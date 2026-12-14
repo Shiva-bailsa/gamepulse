@@ -1,18 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T20:55:38.672937+00:00",
+  "lastUpdated": "2026-12-14T09:22:29.948108+00:00",
   "articles": [
-    {
-      "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTF8xWUFYWURhcng0MDhWeFVnbnhxUzVuVFlOelN2RmM4X2JQREJZNWdoRnNiMElwc2dMU254bEtpM2JRb25TRW5uajZUWXNDcHFNUGZxRzdoUTg?oc=5",
-      "published": "Fri, 11 Dec 2026 09:37:02 GMT",
-      "source": "BBC"
-    },
-    {
-      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTWRPTlZSdThSVHB2UHFXNXI0ZjNaZEw4dHQxZS1fb0xrV2E3QUowOG5fTy00azMwOFZieFBoa1MxZWN2VE4tWm04VGtfM1NDYkgwMVgtVWhhNkVuaTdONkFBVVZQVzF5ZTdyTlJ2UkNadkR3Tmd6MGUyNGxpaXEtejd5YlF4OG90OE1kRXNLc1lfN0N5RTF2Rmt2UmdDZGxCWHIzVC1YVzRSVk9uLWd2N19rNWhncFhIS25JRjZEelA2M3pqdVVPQ3huc204MDVwSnN0LWNTNDlVSFJ2dlFIdlB6X0ZwOHBrR29WdVBMMnR1eEdpV0tZR00tLUlHVDRzenAtR0FxZlNDdXJUaE4yUzJUT08zMlU?oc=5",
-      "published": "Sat, 12 Dec 2026 23:15:23 GMT",
-      "source": "PC Gamer"
-    },
     {
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks - TechCrunch",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1l2M2w2YnpuRWtONUdROEN3MGpPdlVMZ0tVWUotX1BCdWFfbHJ5c29JV1ROc0JfQmpndnlaYmlEdGhOWlcybDFORmdkcFNpQ0FTaGNTQ2g3Yk12R3k5d3NLSDhqemVNLWlROG02SkdobGFDTUJxbHZHV2x0c2JqM3F4NFdEMEtkYjFXdDhZTm15MGpoM25ydEgxT3JtbmhpNEduR01HdE9NaEVN?oc=5",
@@ -24,6 +12,18 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vWmp6X0UtMGhZTTh0S3JfaGhBNVgzTHNVLXRGSks2VEY5cEZfcG1WTHZvd2ZBNUZBY0ZpUGxtUjU1YmV3bHNGVjhDVEQtZUR0eWJ3Yzln?oc=5",
       "published": "Wed, 18 Nov 2026 08:00:00 GMT",
       "source": "BBC"
+    },
+    {
+      "title": "Alienware teases new ultra-slim gaming laptop - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOEhNRHdrNjNzaU5pUFR2N3d4dVdRQU9kLTRKS0VYZldBa2FRUEkyRDZZNmhVOWlwZVE5RHp4VlpvTkN1amwtaURCLUkxVl9BcXRWeHF1S1JCWFdBaXI1NVNDNDhSUnZjd08tcm1mYVJrbXhnZWhna0ZjR2JYUlpCV2poaEp3N3hDaXg3UWtiVEUxTlB2?oc=5",
+      "published": "Mon, 14 Dec 2026 02:21:00 GMT",
+      "source": "Notebookcheck"
+    },
+    {
+      "title": "Nintendo holiday sale offers $20 off select Switch 2 and Switch games from December 13 to 19 - Nintendo Wire",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWnFYeXhNMHJ3dFJZcXNzRkVfZjdGeUZfNkJYcFJ0clFiOVlLQnFTMFNYUXE0aVFRVC00d0cwalFPcERFWXZ0VXdvNlJvZ1NrRnRMNWloX1Ruc3htTzhabmZONEhpaU9zYVppTXJqTi1McktndlZUX1Y1MnEyUGJWRkpTWExNM3JDTUhOdFJpY3F0OGNvSVVneHFWUU81QVZFM2xzVzN2YjllMUtFV1lCR0pPcllBbWJzM09Fa3pFUm8waVlaS0R6RkdHUmZUZw?oc=5",
+      "published": "Sun, 13 Dec 2026 15:54:31 GMT",
+      "source": "Nintendo Wire"
     },
     {
       "title": "Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19 - XBOX Wire",
@@ -50,46 +50,70 @@
       "source": "BBC"
     },
     {
-      "title": "'Gaming jobs have moved abroad', says IOM boss - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1NTNkc21EM080X2xZWV9oTnpQbnBzQllKVWpBb2d1VV9mYkVDd3h3UlFIbkt4SDNmcmlBZklJa2o3SDVLbC1Kd1JISTh0RkRZaDNYNGh5azB4a00?oc=5",
-      "published": "Sun, 13 Dec 2026 07:15:53 GMT",
+      "title": "REG - Winvia Entertainment - Sale of Romanian Online Gaming Business - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUllaG9QUlE0QWRBdDVRTU50bi1VSV9LYXA4N29xdy11Yk5YUU5qUFVWZHBvd1B1dkdYUVgzcHpfT0ZJdndRdUFxeWliTEJIZE4waThsSjZnc1MxN1pqRWNCTUpkRjE4NGF6QnUtM0J6NTRJcEFuTE11SE94TmtrcTVsVWljTTY4ZUZPdzFTQUE5bFZ4TU5RMzh3MlEyOGhDa2UwTHRTWmZGZnhob1pDZjAtQ3ZtS19ja0IyN1JmcUZFVkppVE1tZlJXY3RPMUlhQnBEMHV6UQ?oc=5",
+      "published": "Mon, 14 Dec 2026 07:00:00 GMT",
+      "source": "TradingView"
+    },
+    {
+      "title": "Navyug Global Ventures backs Shortgun Games at $28M valuation - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQmxWTlBRc2k2U29SVldnZ29HMGhyQU9Td2d6QmNiSWZkYm12Rml5dVhVN1o3QUZvNVVsS1FpVWhoNlZqTDM4NFpXNjk4MGIyRF9pelVXLVJPMXRST0hSUmNvMzhRaGZ6bTJPckc0eDF5MzlXQkd6THdXV19OUHdwZFIwNU41aVdFSHUzNzlDQWVndDJoVGxsVElR?oc=5",
+      "published": "Mon, 14 Dec 2026 05:16:40 GMT",
+      "source": "Dealroom"
+    },
+    {
+      "title": "Acer Japan to Launch 8-Inch Portable Gaming PC \"Predator Atlas 8\" on December 21; Top Model Priced at ¥299,800 - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12N2JoSHZENW9SbDJVUm5YbHBCaFFmWmRiTmpOWkRTUXhsWWRNR1FNUlJFX1BhTE9GUHJoUHJ3dXgxWjJiUW9adGJ6aFgyRXNhbjFfdGVHWFREWmZtMlRwM0U3TWhraFVjZWUtYnNpZFpjdEpXWWc?oc=5",
+      "published": "Mon, 14 Dec 2026 08:05:00 GMT",
+      "source": "BigGo Finance"
+    },
+    {
+      "title": "Winvia Entertainment Agrees €185.4 Million Sale of Romanian Online Gaming Business to Focus on Prize Draw Competitions - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkgwM1UwWDZ3XzNXaXFTelNsZHlwMWJYWUlIQ3pMNmFVdEp0VVpqTTJ5S0kwQ3VNVEZXaHFQUTA4ZURubVZhNGZvZTFRZzZQbktTUkZSSFNuYmtkaUxadUw0RmlSNGlCMDZxOGlQRzRhcExOSUtIbEpnTHFaeW1WTlM4cDB5YmxRbHc?oc=5",
+      "published": "Mon, 14 Dec 2026 07:50:04 GMT",
+      "source": "Yahoo Finance UK"
+    },
+    {
+      "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTF8xWUFYWURhcng0MDhWeFVnbnhxUzVuVFlOelN2RmM4X2JQREJZNWdoRnNiMElwc2dMU254bEtpM2JRb25TRW5uajZUWXNDcHFNUGZxRzdoUTg?oc=5",
+      "published": "Fri, 11 Dec 2026 09:37:02 GMT",
       "source": "BBC"
     },
     {
-      "title": "Newborn Dies After US Couple Allegedly Leaves Baby Alone To Smoke Weed, Play Video Games - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNTBvUTRzV0dTTGw0Nm1yQzJraXhrWkxISWRoamthZlBKczFGcmEyWUZpcm4wQ0k4bTZxVTZqNm9rZTRvNU1QdHpZYVFxOXZVQTNhNWdTMDhqUXNfYWQtTnZjbFdqNmczd1lIYUdEVVV4RWlJdTlRZ3NGTENpOW1Eb1VTRE1ZZnVIcHdhUFAxWDVSMjBGX1Z6MFQySUUzZXd5OW5FTVR5Tk42SnVxZFNmOW5R0gG6AUFVX3lxTE4xV1MyLUotQ1d2NW9xYXlkZUhoSFhzT2kybXRVbnJ1N3BjLUwzWGstT2dSZDNFQlJTdjNMVTNMSXppbnJVZDF0dy1uQy1WSVBObUd5V3F3TGsyYXBPeWdKMVV2T24tX01nOElwaF83VEhVZVJBbTdnVk8tN0xOY1JJamZfRk5Pb1BqeU5uTnpSUkVmMWRlQk93c25kSDZfNENXeHNkUXdITnNJN05pQ2VwTnozVWM5cm1Wdw?oc=5",
-      "published": "Sun, 13 Dec 2026 06:09:35 GMT",
-      "source": "NDTV"
+      "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027 - ASUS Pressroom",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZRbndyeTZXaHlyR1JwUkp4QWY5VnR6Z1BsMnV1VTJyZTFzZXFyS1c3SEVFNFpUTWZtN2M3OFo1WklrelJ4eEMwTkxpZlZBWnNScVZQakE5WDNIaVNpOHpPTnZ5ZnV4cTFCODlIQXZOZTVUelBCZFRaWEpkZU5YOVBkeEJpbVpJelNIQ3VjUE93eVhVd0psNlllQWhEQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 03:53:14 GMT",
+      "source": "ASUS Pressroom"
     },
     {
-      "title": "From 'GTA 6' to 'The Witcher 4': Six games that turned heads at The Game Awards 2026 - The Week",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUFBIT3RCVzZ2STY3di1fQU1nYVN5aG9BVHd4aERpcTdHcFFoMUxtbnhQaDhCZl9HTXdpOHlwWDVyS3diT1N2SHFZMnNxZ251dlpQZ3RUSUsxREVWbnBMTWhUZFB4X0ROWUNYSl95RjFfQk1aR2M5bVdSTnBsVGFqSDJReHNvamlJMFliOHpCalZkUTFoT3JJZV96Q2drOXVOOFlheFhCdjFvZDFzQXZQeld5R2prajFoWlhvUVh5R1VMVEl5LVdlMVFnN1jSAdIBQVVfeXFMUEVJNW5GdG5ySVFkZE14eEpUVEVLRjNNaHNsZmZxb2pwZnpkQ0ZQOHBSUURqajAwald4d2xMMDRSR25RSmRLN1RMOENtTkxfZmNTYWJqa045dWZTUndMQUNnRzlvR3ljd3l6eVNhWXVDZXpndDBLdm5sUGNGM0dNcFVMa2dMSmdDcmxFd04tZ0NLVnVHSGNrQU52RzV0em1KM1VoRHlaaFEtNjIwVlQ5X19Oc01Tdk93cUFpdm53ZUhJcTN2OERUWXQxU0lNUnpIdG5R?oc=5",
-      "published": "Sun, 13 Dec 2026 19:08:09 GMT",
-      "source": "The Week"
+      "title": "Pentanet (ASX:5GG) Lifts 9% After Cloud Gaming and Telco Businesses Post Higher Earnings - Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEw5UHg2WmFJVlRyTHBwejg1bmxoNEZwcUFaUWU5SE8ycEtNOEltQ3E1OG5uSVo4NXl1YWJkN3FDY3ZQTTlpajhDa2drRzNHSFJERkVKSGxKUGQtNzFjc3NXbHJibGxib2dILVN5NURIUHMzdDBqaW5BMzNDMVFQRWlvbFJrTWpEN3JORGVGMXZqTXBzdXFLT0hwVE9IR1NKUkhycVNIOV9HLTdwb3JlbTRLQ1dqUnB0dlR1MFJR?oc=5",
+      "published": "Mon, 14 Dec 2026 03:24:00 GMT",
+      "source": "Kalkine"
     },
     {
-      "title": "Watch Disney’s Gaming Ambitions Raise Child Safety Concerns - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTW9OeVNYYzdSdHNBRTc3dEU3U0pDbV93ZW95Y3RuWVhIaFhhTnNkRG1KZDlVQjEtd3ZSLUl0RmVhb1ZYd3U4REw1cTFvVnRiVkRHcnVEWFhXakkzTWdhZi0tU0hFLXM1eThHLVd4Wkw5MkVISG41UDVzV1FlY2h1ZHVObzMwVmtjTk1WU3JYUHowODR2RUdTSVEybmI3M2I5M1M1SEFydG9xaXA3?oc=5",
-      "published": "Sun, 13 Dec 2026 00:00:00 GMT",
-      "source": "Bloomberg"
+      "title": "Venba Developer Reveals Veera With the First-Ever Tamil-Language Trailer at The Game Awards 2026 - IGN India",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1lZU0U2dU40SS1YQ25LWFJZOGNDTnp3cXZWblZpVmlmSG53Sy1SMVBXTW9TWmdVQS11TWdBRGpweFRtcTh4NDgxcGRZa2lMazRtajRNZV9JQ0FfU0dtQVc5ODZnLWVHZkxWY1BycDJheUJaODJVU1BYX3lBbU9vSGJxdzJ0Vk1CSGZoX1RWcVJ2cXlUQXJjSm55MnZqdVN1ZTlzZXAtSlFQcUI0bFZfdzAzQ01mVFE2Ql9fMWhBbWZSaTJ6bWdB?oc=5",
+      "published": "Mon, 14 Dec 2026 07:41:08 GMT",
+      "source": "IGN India"
     },
     {
-      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFB3Y2R2Q0F1RFhZVjN4all4UHBueWdzMm41Mk9DdExOby1pMjZwNExqZERWaGgwc3pOTDlUZy1zZE4zZHcteE9GWUNBTC1BS3Z3NERTQUdnNGhCWmxWS1BDajVpN05SdGhSZjNTZnEtNzZtM3o2WlJhSkdEdE1JZjJxcW9WSTRYNndkUlBVT3dIYlZyQTFyU1NPc2ptb1VuOXZ3NWh4enNCdmlaS3NfSVotU0U5N2JjLXlXZVB3LUtrWmt6VVo1QnlfazdBaXJsOTd3TW1B?oc=5",
-      "published": "Sun, 13 Dec 2026 04:00:56 GMT",
+      "title": "2026-27 college football bowl game schedule, scores, TV channels, times - NCAA.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmN2RlpFcUhtT1k3M3lmUjQtYkdJaW0tdUpuek4xRVdfQXI3MklYV19tZzZJSDdfUVQ3dGl6c3daRnZlYTNXaVBPRGc0UjRybkRiVEhyZmZoYVVhZVBJbVg4NURPbGI2MFNGMjVtbEdJVFg2dm5Jc2VDSzF4bGNjSE5pbENJeHU2WHBrYnJydGxxZGtaVEYzRkhwaV9UZUVJSkpnN1lnSGhINlF6V0xwY3lqSG5HQ3dfekZnMHlla9IBxAFBVV95cUxOWGpxWmkyYUtkOXpOZFJZX3FUUmJNRWU4YlplMFZhNUY1TGgyZ0lPZXA0cUxqZlF2LTVPX09Md0R6bURONDlOSk9SMjVGMXU4RU5meFF0WVN3SDB4YXVWRDc4T0Noal9iVVEtN3JFZ2ozSXdTOENEcDh5YXpzR1ZBTlEtZjJXb19iMm9FRGFKb0NfaW8wZHloMGEtaTlNMlI2UktYWkxOTGo5SlRTU1JDZUVmUTJwOXNNanFkT2ZiZU5wc2JK?oc=5",
+      "published": "Mon, 14 Dec 2026 06:56:38 GMT",
+      "source": "NCAA.com"
+    },
+    {
+      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future' - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNYldJd3QtVGJTYXBUcVVlNEFCVzRBcmJxSURxU2N2LW01Z3lEdWRtZFhTRF9vamVfOHFUWUNsYXJUc1B6U0YtMkZsU1IyMzM3YjUyMmlrLVNZN2hmUmstcHlBT09iTzR3OUd1VktCTHVMRnBVN0l4V0g2aVRMMjMwRW1Sa3pPdXdKa2pFMVhtSWNfUC04Z05iSWRJVXNnNWxiQnJoY21YOHAtcXdsYjJ1clNqQnQweURyX3IwLWpHb2hLdzhBQUswOHlDVHhuckVQWm9BUDVtQWJ3MjNfbjk1NkNmR0N4RjB6UjFRc3pvOGFGUEdnQ19yTkVzQUo?oc=5",
+      "published": "Mon, 14 Dec 2026 01:03:38 GMT",
       "source": "PC Gamer"
     },
     {
-      "title": "Steam drops 100% rated multiplayer game that's perfect to lose an evening to - GAMINGbible",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDlVRWwtSUZrUnRrTDYwbWNrMEJva214amdUS29rWWx1ZFp2TEpXLTNoc0V5Z19OM212TXFmOGhoMmpOcVNzal9qTlM3dVpaR0l4VDhvdkZTUzduUncwRjBkcm1zdTFlUldjRG9tYlJjNmJvVnpJejlnbG4xc0dFQVkwUkh6bUkyaWstVGU2d3ZjcC1xLVM2MQ?oc=5",
-      "published": "Sun, 13 Dec 2026 20:00:00 GMT",
-      "source": "GAMINGbible"
-    },
-    {
-      "title": "GTA 6 Sells 60 Million Copies in 21 Days as Online Multiplayer Faces 2027 Delay - https://ascendants.in/",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTZ6VzU5VVB2eHJqSWxyU3ZaM2VaWXYwQ3NYN05QQUtQYTF1Q2tWSWRoMFlMdFZQQjRUY1luSWg2VU16QnFKZWVNenZQbEVWR19GTUp2ZHVxbm5KVERlQjh2ZTVweDlVREV5V0ZMR05YNV83VFlac3JHRlJMS1FrMVFxSDBjSktYeEZVakFkWDFqejZJYmZMbw?oc=5",
-      "published": "Sun, 13 Dec 2026 06:58:21 GMT",
-      "source": "https://ascendants.in/"
+      "title": "GTA 6 Has Players Experiencing Something Bizarre. A Psychologist Weighs In. - Slate",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0Y2l0WWpDcUdjQXRGQUdhakRucUtMTy1za0dEc1hfQkdnMS1PQjVLLUNGaEgyX0JNYkVpTVU5LXRsbFdYb1ZOUGgtbk15VDZYb3JXZVpKRHRlS0prajZSRE9KdWdUM1lOMll3cFlzXzVjMjFOelNZ?oc=5",
+      "published": "Sun, 13 Dec 2026 10:45:00 GMT",
+      "source": "Slate"
     },
     {
       "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
@@ -98,40 +122,34 @@
       "source": "Variety"
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXA0dTU2cWJ1V1V4dEdkYXVGRm1ycnRXbWhPOVMxWmlubWFUU09TT2lPUG1pUHQwQjJMUDVldmFsbklmVjBES00yUEZSajFJMHNVSzJrOXQ1dUZrclcxblA0ZFc2WUMxejdlTnBwRV9fNVdMc2VPN0RCQkI2dUNqTEgxTEJwM09EUjBVNmZTZDc5TXpPSUpyRUFyQVRlMDVQSlVlU3JKSmdWMjdTeWpwOUYybw?oc=5",
-      "published": "Sat, 12 Dec 2026 19:13:02 GMT",
-      "source": "The Verge"
+      "title": "Winvia Entertainment To Sell Romanian Online Gaming Business For €185.40 Mln - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMktDR3lzdkNzdkwzeS1LSkd6WWtJQ21uWUVGRFg0b2lNVGRqTjVmYlJVaXBYLU9rcy1XWi1tZnVYd2hCR2lBbGJXTm80TTNKaTZNckxJelV4Q0FKTWZQbFFNYnZ3cnpXNUNSZ08yS1dnNEZoaVVxZ2dlamdEN3o2UGVIUDNWWklYU0plSWJZOG1TZzgtVmozekg4NTJ4T2o4eG52LUt1dk9mbmtUTF9hbkNJUW15SURFOVpwdnlDVzdsX1hDYWJ5UWh1VDlBaGdqcW9kdnRDdDE1QVI3NGc?oc=5",
+      "published": "Mon, 14 Dec 2026 07:44:00 GMT",
+      "source": "TradingView"
     },
     {
-      "title": "‘Grand Theft Auto VI’ sweeps Game Awards with eight wins, including game of the year - NBC News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUNHWWp6UGFvZFo2eEVMRzZkYlc0UFZWQlh4Y3J3anR0STZRbnM2b3ZpdWF2Vk9kMTlUODdjMjlNcExxYldXOGJ3ODF0WHdrUjNweHJtc0J3Tl83TUFqWEpwbFdidlBueEY5TEl5ZGNaUVdJNDNkLWoyenVGT2ppZm1CNHRadmJkQVV1S25DY3lhbUwxbVBmSURSNmNBSy1nTUgwTQ?oc=5",
-      "published": "Fri, 11 Dec 2026 05:21:00 GMT",
-      "source": "NBC News"
+      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027 - Polygon.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RT0JJSkhWZGUwRVN1eW9pT0kxYlVLVDF3c0tsVWtXdjJlTlFTejdUcUhINzBrM1pOTEFnYVlRUzRueWJPTks5NFZWdDBNanloRlpBazBxQWEyYXNvQkxUMWVYdzNrTjBkajdFblFjNVVLdVlkWnItQXJ3?oc=5",
+      "published": "Mon, 14 Dec 2026 03:23:00 GMT",
+      "source": "Polygon.com"
     },
     {
-      "title": "Carlsson, Forsberg among projected for Sweden for 2027 All-Star Game - NHL.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0kteVdwZ05Wc2NlM2l5Yi12VE9sYzZpUXRWTGJHa3lxeWc1U3RmUF9xSG5WNW5pWl91c2xfNGlReFhFczZJRjRRRDJUbzQzdWpJcHdwRTZQaEViVTZIcy02ZjQtUVV2SjdXZGZBLVBiaTJ4bUl6YjJQdWxITXZtWEVuWlRVdHJmV2FKZmhCVFk1Zw?oc=5",
-      "published": "Sun, 13 Dec 2026 05:05:56 GMT",
-      "source": "NHL.com"
+      "title": "LINE Games raises $20.4M from Kakao Games to build PC, console titles - Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUFZRkJoR0RQajQ3Vl9rYnV4N0R0N050cmNOY05UYkEtYk5ISjJJeWNyMEpkem1Jcl9nMkRaQk1NRjU0SVVQUXZibjl6Y3NnX1Q5U1RsZ2xrQUpvdkE4T1pkREVLbkZCcHVldWdEbEMwbDBCSW9WZHRFWWtqWkstUml0VVpyTHFXR2VZVGhlQjRhU3Nwa0d1U0tDM0tmNzdMV3J3?oc=5",
+      "published": "Mon, 14 Dec 2026 08:26:23 GMT",
+      "source": "Dealroom"
     },
     {
-      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb3RvN2pNYlQ0dWFmaVprdXNzOEl0X2I2Y1ZCU2k5ekw1a3plRnpPY3pBeE1HUjFWYnp0Z2djZDlyQmRUS3lvVjVVS25YUW1vbE9uRXlBTzBZRUlRWTFxT1Z0YUtUb1VGZE9wVEJaemQ4OUtoWk92MWI5ZHFIMGhZWmgyNVREYXdqaFI0VTVSU1BZeGU5STYySGZLWEc3bmdCZHkzSWtMVEJFRjlraXFtSVBIQnhRajAxUlhISERjZk9ZQXUxWFZ1dy1iX1M0OEc2REVzN281eXMxQ0tvVWczTUtuUko4ZFhWYzhwWlN0MzgtN3JCLVNaVUZjaFVDUUhJcWFnMjFzRnRtc2RyQ2dwaGRBQ0Y2elVzWWlxUGo4bVNPLVFLUTRoM09yd2FiS1kzZDloY1JkNkhNVGNlTjZYdHRSUE44Q0IxT1QxVHZDYi1TZ25vVndOOHRTNUt0eDA?oc=5",
-      "published": "Sun, 13 Dec 2026 12:24:13 GMT",
+      "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4 - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOa240UW45RkZjY3R1dzgtRHR4LUU4YWhqVjhrLW5MSjBINkc5eElHS0RYa0RaeE1TaGtqSXVwTy1Gd1Q3cDU1a2dkUUxtLTBYcHRTQ2VNT3JVdWM5WE1uNGVNQzlwdnpQNDQ4Nkx2cW8xa08zZ0ozUk5yRFNXNWVLa0hCVHVuR3RXeEpyX0p0NVZrZTdZOEs3bUZycFE2b0dodWFvbnRLS2l6RnUtSktyaUhLOGpTYVk5REw2dmVXNXlUQlRfN1pHUXhqWjFsSk5uc3JBVW9SYkhvTnpVQ3JRRnNLeFBmeGlaY1JUc3cxaFoyVTlFbHhSaFpMMEJoenJBR3g2VElScTFZUE9HclB3Yw?oc=5",
+      "published": "Sun, 13 Dec 2026 22:58:21 GMT",
       "source": "PC Gamer"
     },
     {
-      "title": "‘GTA 6′ Developer Rockstar Games’ Workers Vote Against Union Recognition (Gaming News Roundup) - Variety",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnVxdDEweU9EN3lnMkJURkpIRFJEQTFEN3pSblhTQVF1Y0ZjYzRnaU1ta2JEN3lCc2lCbVZNUllPSHZ3MkJERFdjTDc0QTVLWDV2TTRfMkJiZVI4SGJzWjRXVlVGMlNXVnhYZmphb1lySWRCamlRQXMxaVdYVjZKUjBQdzZfRGR6dmNJ?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQR2VYN3k5bGVzQmJOTHVYcXA3Vjl5OHpSSTh3eEZYQ0RrbnhXb1FoWHNuWW5JaV85U3lVUlR0RVVDVU5KckcxNWk3TGplSm9USGdVLW81clBOV2t5eTZkeWRpWDZLTjVLa0tuUm5jTWVsd1FPMU5tbDQ0VENHdnJSM2k0VERjMU9PUkkzSHBIMjNiS2hqVF9nZzFtV2NmbEJ2cjdqSzBMWDdaYU94VDF3Q2ZuVEJfQVhxeEgxR2FUUnRRaWxkRkpqUVdYeTJ0R1MyVkQ5ZS1qeUlTODlHSktDQVhNOGc5MHF0c1hwMVQtTWNaUkRBamEyQk10ZGptLUFBeVpBT3FEcERReDMtcG1TRFZ3?oc=5",
-      "published": "Sat, 12 Dec 2026 20:41:42 GMT",
-      "source": "PC Gamer"
+      "title": "'Gaming jobs have moved abroad', says IOM boss - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1NTNkc21EM080X2xZWV9oTnpQbnBzQllKVWpBb2d1VV9mYkVDd3h3UlFIbkt4SDNmcmlBZklJa2o3SDVLbC1Kd1JISTh0RkRZaDNYNGh5azB4a00?oc=5",
+      "published": "Sun, 13 Dec 2026 07:15:53 GMT",
+      "source": "BBC"
     },
     {
       "title": "Drama, chaos and uncertainty - a game to sum up Man City's season - BBC",
@@ -140,22 +158,76 @@
       "source": "BBC"
     },
     {
-      "title": "Clash over Beast Games filming new series in Rome's Colosseum - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LT0d5WGpVbjVselg3REZYRGxnQ0JrUDJ3RFRtXzN1Z2tQcm1pY2VCQ3QwU1JLS2VXWUF5ZHNUY29FeFlPa0RGVGFJaTYzQnR6dEhrOUpUVm5sOUE?oc=5",
-      "published": "Fri, 11 Dec 2026 11:14:21 GMT",
-      "source": "BBC"
+      "title": "The Bills’ game, and season, was in trouble. Then came Josh Allen’s comeback. - NBC News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdXFUMFMtRHVCeXdOYUV3MDJOMDdvVVhpUUJtS2hKSEZOQkVUT3liaUMybTZrUHVmVkRvN3d0SHlnSXQ1OW5Ea2Y5SkJTM2Z5dmNCdThRRXBkQnJzcFdPNDlDUjNodUVMVFlxanlWS1R5a0llRVpKYmhqaDYtYWhER19uc3owcmpsNEdhZ0NUT05rZlFlUGtDcHhid0x6eS1p?oc=5",
+      "published": "Mon, 14 Dec 2026 06:27:00 GMT",
+      "source": "NBC News"
     },
     {
-      "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTDZsVkg1QTlRU0t3dWx6d3ZWaFFOdU5MbDFqWWpSMFFIdkFkM0RIVHdSMXVxczE1RkQySmtfaDJ0MWd6aFJIeVB5VXNSVjYzeUpuaE1DT05jQjdvNzlQUlZ3b0llVkJOdm1MbXVQenc0OWl5OXRlSVBNUEluaVcybk1ObktzZXFUZ18tVlhzUU1ObXh1WVdYRlpNVXpDQWhrbnlicW1RcW1sQ3l4WktEOGhfMEJISExibXpQU2FoWjNVbFk4aHJEY3hSZkU2cFdzR210YlFXNnp6a2VUU2NwcGJJcTNkTlpTUHdkd2lueXExalJJLWlV?oc=5",
-      "published": "Sat, 12 Dec 2026 18:06:18 GMT",
+      "title": "‘GTA 6′ Developer Rockstar Games’ Workers Vote Against Union Recognition (Gaming News Roundup) - Variety",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTnVxdDEweU9EN3lnMkJURkpIRFJEQTFEN3pSblhTQVF1Y0ZjYzRnaU1ta2JEN3lCc2lCbVZNUllPSHZ3MkJERFdjTDc0QTVLWDV2TTRfMkJiZVI4SGJzWjRXVlVGMlNXVnhYZmphb1lySWRCamlRQXMxaVdYVjZKUjBQdzZfRGR6dmNJ?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "Variety"
+    },
+    {
+      "title": "New owner to renovate, rebrand 2 shuttered Tukwila casinos - The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXFMRGZoUWFka0R4T2VKUFZYV1JEUDd5LXJrV180WXA0VklpOU8wZ29rWTE5WXJma2FERHhjWjhjamFZeXh5YkxXT2NZeG1OWjlGNUNmRGhwSk5TQk5sZHluLUZfbTlZTlhkRzU3alRqaWNGS3BQRnJrWVEyMFp6bFROYWctMm10WlJaN1c3ejdhNW83aUh3d29zTkE3TGEyS3pFRnQyczBiYnc?oc=5",
+      "published": "Mon, 14 Dec 2026 07:59:00 GMT",
+      "source": "The Business Journals"
+    },
+    {
+      "title": "Part 2 of the Pokémon Pokopia Expansion Pass paid DLC is out now! It's time to get fancy. - Nintendo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXNZN0NaMXVUbHdULVgwXzIxUlZ6dC0yMTZlVUxqVGpKUE9PRnQ0Skl5MDdHc3NJTnhud3o0VnBpSDc0eFFhWWIwaEw2Q0pnOV8zdnlZdHZJbkN4T3A0bUxZZ0ZaUGc0ZHBncEtrT0ItbTV2YlV5bERMQWQ0TDBIaW9uUUNnX3BGeEU1dEhLVEFrLW1Pc0pwc0lOeS03QXZKZE1ZNjd0VTdBQ1FFc0JJVWlsaGdiWnRRdU80c2NPcDBPSEdqNEVWa1JFZmN5dw?oc=5",
+      "published": "Mon, 14 Dec 2026 05:27:14 GMT",
+      "source": "Nintendo"
+    },
+    {
+      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe' - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFB3Y2R2Q0F1RFhZVjN4all4UHBueWdzMm41Mk9DdExOby1pMjZwNExqZERWaGgwc3pOTDlUZy1zZE4zZHcteE9GWUNBTC1BS3Z3NERTQUdnNGhCWmxWS1BDajVpN05SdGhSZjNTZnEtNzZtM3o2WlJhSkdEdE1JZjJxcW9WSTRYNndkUlBVT3dIYlZyQTFyU1NPc2ptb1VuOXZ3NWh4enNCdmlaS3NfSVotU0U5N2JjLXlXZVB3LUtrWmt6VVo1QnlfazdBaXJsOTd3TW1B?oc=5",
+      "published": "Sun, 13 Dec 2026 04:00:56 GMT",
       "source": "PC Gamer"
     },
     {
-      "title": "Game Preview: Bears at Dolphins | 2026 Week 14 - Chicago Bears",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3MWZJeGo0NktqVWxKYkxfWlY2dHo5dFdiUmgxTnk2Y25mbUx6b0JqakxiczVMc3RDZHh6QUt4UTJzZTk4TmVsczE1YmFIU2NtRUtDUzd6bTAtWFNINjB2R1BIUXhtRXBLQzRpc1phNVU1NjA1RkZKMDBpRU96dDg?oc=5",
-      "published": "Sat, 12 Dec 2026 15:00:35 GMT",
-      "source": "Chicago Bears"
+      "title": "Cover 4: Broncos stage late-game rally, earn 10th win of season with 24-22 victory over Jets - Denver Broncos",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNckFmTnJTRmp0M0l1UnROYm5OQ2F3QzFiYTNzUGYyVVIteF8tMVdWLU9YbjBhR1lwaGlld0ZHak9lajh1UU1JVE9Vb19LYjNFdmdFa2c4dU90UFpEMGZscGFrMUx5Vnk0Ml9tYVptYXF5YmV4TzIxU29qY1kyOUxRZWNBQUF4VG5BWjc3UUhXXzhQdnRySFhrd0dkS3M3UnVzXzQtb3V4a2otN2dPY3o5eEsySUdMUlZjeGUxS0F5V3laSkk?oc=5",
+      "published": "Sun, 13 Dec 2026 22:28:34 GMT",
+      "source": "Denver Broncos"
+    },
+    {
+      "title": "49ers Clinch NFC West Title and Secure Spot in 2026 Postseason - San Francisco 49ers",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGwyUjlpbzdUYkpESUQybVBXUXd4MmdoMm4wYW9YWUJ6RFlPNmlYMkJ0NmttUnRfVEhkS3pGRDZsdVNHaFd1NTJneVBmcjNWZzB0VG1YaEQ5S2tvWmFCY2VoRHF6MW5WZHFqRl93OU85cmxFSExMVzJFU0FUZ081UmZPT1IwWkkwaTBMbjY1QlM?oc=5",
+      "published": "Mon, 14 Dec 2026 03:20:04 GMT",
+      "source": "San Francisco 49ers"
+    },
+    {
+      "title": "GTA 6 Sells 60 Million Copies in 21 Days as Online Multiplayer Faces 2027 Delay - https://ascendants.in/",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTZ6VzU5VVB2eHJqSWxyU3ZaM2VaWXYwQ3NYN05QQUtQYTF1Q2tWSWRoMFlMdFZQQjRUY1luSWg2VU16QnFKZWVNenZQbEVWR19GTUp2ZHVxbm5KVERlQjh2ZTVweDlVREV5V0ZMR05YNV83VFlac3JHRlJMS1FrMVFxSDBjSktYeEZVakFkWDFqejZJYmZMbw?oc=5",
+      "published": "Sun, 13 Dec 2026 06:58:21 GMT",
+      "source": "https://ascendants.in/"
+    },
+    {
+      "title": "'Grand Theft Auto VI’ satire even targets video games - The Star",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajRaeVZkdDVmZERodE5Na3ZKamFRWlpCNW5vR3lTenFqT040bTdHbDdFWmh3SmVqNW1DX1JQNnVmbmJsUDhnNnVxUFhMZVI2cXQwN2VXbGc3dWVGejNhbjNsY3gtQ0JpMlotTjZQMEVYM09hSE5hVy1VM0hCOU1yenZrd05IWTNpMGVrdkdjdDZDanhsbDZZRy1GWXAtcHh0RHVXVTlYM2JiX2c?oc=5",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "source": "The Star"
+    },
+    {
+      "title": "More than just a game? Ukrainian brings defence of Kyiv's skies to computer screens - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFFXTnRfZlI4amM1Qm1LMFhFenh6X3ZTVnZvTTJIMGhHSnlSTGZEYklobllCZnpxenNNOXFwTTZNZEtRbHlMc3BsYUcyMFhtc2tmRUVBczZpSUxaaUlWZWdMOG1kaGI4VmYyN2ZaSHlLR0ZxRHV0dzhaZWNoOGg3WldGU1JhSDJRNjBmdUVsRjFaaXc4aHhNRGVlZ2pNNFYxb0dJSHRMenNfVEFCd2FTbktIVTdxempReWt3cG5ZYjZoRzNXNnNmbFpSaUtaeDd2T0E?oc=5",
+      "published": "Sat, 12 Dec 2026 09:03:00 GMT",
+      "source": "Reuters"
+    },
+    {
+      "title": "Jets-Broncos Game Recap | Despite Late TD, Green & White Fall, 24-22, to Denver - New York Jets",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oTW9KdWwtTFRLcWNuZ2ZDWUpGTkFCVE4yVm1vMzJzNWtvbVZwc0RNOHVVRmNoZjNwVjdoWkZpZ2RVWGoxcUhkX1NDU21fOFJ6U25MbGdzbHBfTVFxVFl4RXZpc25MMDBJRXZSNXJGcVZZUm5mTnc?oc=5",
+      "published": "Mon, 14 Dec 2026 01:01:32 GMT",
+      "source": "New York Jets"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYXA0dTU2cWJ1V1V4dEdkYXVGRm1ycnRXbWhPOVMxWmlubWFUU09TT2lPUG1pUHQwQjJMUDVldmFsbklmVjBES00yUEZSajFJMHNVSzJrOXQ1dUZrclcxblA0ZFc2WUMxejdlTnBwRV9fNVdMc2VPN0RCQkI2dUNqTEgxTEJwM09EUjBVNmZTZDc5TXpPSUpyRUFyQVRlMDVQSlVlU3JKSmdWMjdTeWpwOUYybw?oc=5",
+      "published": "Sat, 12 Dec 2026 19:13:02 GMT",
+      "source": "The Verge"
     },
     {
       "title": "‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak - Bloomberg.com",
@@ -164,58 +236,34 @@
       "source": "Bloomberg.com"
     },
     {
-      "title": "Game Preview: Jets vs Wild | Minnesota Wild - NHL.com",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NWGxhcHNlN01xZnRqUy1rYzQ2d3ZaVWRvdy12ZlhQWGxleVpHWlJ2eEo4YUE0bWhEMHNoMUVycWdLbGREQWp1OWdQQzVpTW5wNFdza3lvSWU3azN1VnRheDd6cUpxNmh4aUJuRGwtSQ?oc=5",
-      "published": "Sat, 12 Dec 2026 23:57:13 GMT",
-      "source": "NHL.com"
-    },
-    {
-      "title": "Sixers, still without Jaylen Brown, drop third straight game in blowout loss to Magic - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdURxbTMtSWx6SFQxS1NpMm84cTBSOUJLSzJ2ZERyeXItOFp5ZHZCbkNMM3ZTWkdjM1NZdEktNnluLVIxMW9lSExSYmZGUnV0SUx6ZGFIN3I2dW9Uektkc1o5d0ctUVVRSlFTVnkzWVdHSnkxMWdLYzNITnJ4ZVU0ci14cUNaeHFCblVhTDhZcVBEbzdYS3JUQmJaUFVCeEpCdzJ3SlJyV0owdXpMN0ZNY2pkTmFMQW9lenp5R0Y3VHNuNDNrckpLN3dPY2k5eXQxU3ZyZ0c3bXJMWC1wQkZ1R0hiMA?oc=5",
-      "published": "Sun, 13 Dec 2026 03:33:00 GMT",
-      "source": "Yahoo Sports"
-    },
-    {
-      "title": "Witchfire 1.0 launch date revealed in Game Awards trailer - GamesHub",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSTJGM0FuZ0NINGQxTUhXZEZxQ0lFMld3cF9kTFFSbjMtX3NTbXFnd09GcXIzUUtvRGt1UXI0TDl1bXRkOFprY0JuaHptTEk3TDJUem9yVFpZbHJjUUNxSm0yNkowNXJfWmZkMEhNWGk4d1VlMDlYTU16RG1pQXAzZTVXRFhSa1N3REo0ZjNCQU9ITFJm?oc=5",
-      "published": "Sun, 13 Dec 2026 09:58:42 GMT",
-      "source": "GamesHub"
-    },
-    {
-      "title": "Luna December Content Update - Amazon Game Studios",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tN0l1aXJXNEk1YVZHYWdIR2JjR2NBZXJKMWZiR3RIS0tDTlNNVExmNEhZbTJqUXIxRng2eUhUWkxuNjdLT200VXpldUZUNWNiMzB3SU50VWJSMWJOTDhlTXlUb1FCRERSOUFHdDZTTWZPQ0xPdkxsLXo0Xzc?oc=5",
-      "published": "Thu, 03 Dec 2026 21:26:44 GMT",
-      "source": "Amazon Game Studios"
-    },
-    {
-      "title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million - Variety",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmNRb3JTVHdha2owQjhILTNvZ3BSV3p0Zk9kVE9QQ2oydFQ2eUVRc3dMemRKS2NUaXF2SVZ1d0hFd3pVSmpqMFN0YVhEQUFndmVWSWZRMl9lTW1uUkdKVkxOeTRVeHJIYk0wM2RCcGpVTnBhRmRQYzZWbFY3c09vV2dqWVhyQUI0T3NHakxnUXg4a2RENUNLYUs3b3ZCNkx2YjFIaTdINks?oc=5",
-      "published": "Sat, 12 Dec 2026 21:27:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales - Take-Two Interactive Software, Inc.",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFVKWGxPZEhCVC1ZRl9YUUxEaW5mWmRFVEJrSjhxeHhDZGRTeXRQUHR3VEpOV1lMVUY5ZU5NYmlFaG14RkxvZ3dLS1JTRGRYUzBPQzkxeGlCZUZxWVFzLUkzekJ1R3VmQzdJd3N1SFkyd2hxRWF6bVZUS2ZmaVdEMkxQN29aM2Q3WWZHVkI5MG1vMzNsWHI1bDJtTQ?oc=5",
-      "published": "Fri, 20 Nov 2026 19:31:41 GMT",
-      "source": "Take-Two Interactive Software, Inc."
-    },
-    {
-      "title": "The Witcher 4's narrative director says, 'The books are our Bible' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTBaSEhmYnF5Rk40YnhDNXVZS0kxcDhNN1pkc0puaG54UF9KY1E0YUVJc0ZDb0x5eXpqQ25MNG05Z3ZHYXZ0MTJia1ZyZE1vZzVhc1pmMEpCUlRtbHZwMDJrYlRzZDk1MzZPaWJKT3dJdlBCdXBGaGRwQjJmQmotdkF5MVhlZmYxZ3g4ZG5Sa3dSbkt3d2h0cDRNQkVFZW5uT2l5TTFHeEc?oc=5",
-      "published": "Sun, 13 Dec 2026 01:50:35 GMT",
+      "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours' - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb3RvN2pNYlQ0dWFmaVprdXNzOEl0X2I2Y1ZCU2k5ekw1a3plRnpPY3pBeE1HUjFWYnp0Z2djZDlyQmRUS3lvVjVVS25YUW1vbE9uRXlBTzBZRUlRWTFxT1Z0YUtUb1VGZE9wVEJaemQ4OUtoWk92MWI5ZHFIMGhZWmgyNVREYXdqaFI0VTVSU1BZeGU5STYySGZLWEc3bmdCZHkzSWtMVEJFRjlraXFtSVBIQnhRajAxUlhISERjZk9ZQXUxWFZ1dy1iX1M0OEc2REVzN281eXMxQ0tvVWczTUtuUko4ZFhWYzhwWlN0MzgtN3JCLVNaVUZjaFVDUUhJcWFnMjFzRnRtc2RyQ2dwaGRBQ0Y2elVzWWlxUGo4bVNPLVFLUTRoM09yd2FiS1kzZDloY1JkNkhNVGNlTjZYdHRSUE44Q0IxT1QxVHZDYi1TZ25vVndOOHRTNUt0eDA?oc=5",
+      "published": "Sun, 13 Dec 2026 12:24:13 GMT",
       "source": "PC Gamer"
     },
     {
-      "title": "Blockbuster GTA VI release shows cultural, economic heft of video games - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmVUcjFqVHQ3ODNqUlJONHpXLUxoWjlDVzNha1RoYnVPT2tnV3U4X2dpXy1XVE9WSlYxYjZUYUwxbXJwYU9QYW5DczNkLWJfS3lHdTBQaF9seE1icnpTc3Zwdzl5eVA2bjBLdUw4bFd4UXMtLTliWmdFYzcwNk9iSDZJV21OWVdVZGJvYWNWSzd0Ukx0S3NqN2NZN2dUeWNUSEt1Z1F1cWZmakFTT21JdTB30gG3AUFVX3lxTE05cXJ6SFh5dlBPY1lXTDR5OEY2Nm5INUZ2SGozTWVZUHNINU5lUi1YMGwwQU56RU4wZzRScUVRTmlIdHZsd3dQdF9qRFNNaFVOeUJyYnI2VGVaUWo0amJHQXRDczNqeE5vS0RqNW94R2tFZVV5VWhqcVJGWFQ2U1ZQUDl1Tmtpd0VubWlvamNQUWgzQTFzcVNHaVFZdlVONlc4c09sc1Z1c0FJWlFiZ3VxZnN3azhiOA?oc=5",
-      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "source": "Al Jazeera"
+      "title": "49ers clinch NFC West, earliest they've wrapped up division since 2011 - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0xEcThxZmJGRUdNX3ZNNjJBZUNuRncxcGtIRHEwZXlvMXlDV21ybFZkQzM0dWZ4bHR3dWxjSEVWcTU4VFB1SGdOaHhzemtjb05sQVhaTmVKSTRRdEoxQnZQWDBDSEdRS0ZVY0I1WDhIa0xCajB3dzdsd3ZidmE0c2RCeEdnSWxMb0daTUtwNUxSdDQ?oc=5",
+      "published": "Mon, 14 Dec 2026 02:42:00 GMT",
+      "source": "ESPN"
     },
     {
-      "title": "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNm95ZEIzSWJPaVhFUkE1dVRVTDJoTFUxOGV2WUUzRjRYRkktMFoyU0N1Sk4tcnpoOHVvMEV0X2FRckVKV0pZdFd5SW42QWs2M0RlbV81am8yNW8?oc=5",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "source": "BBC"
+      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQR2VYN3k5bGVzQmJOTHVYcXA3Vjl5OHpSSTh3eEZYQ0RrbnhXb1FoWHNuWW5JaV85U3lVUlR0RVVDVU5KckcxNWk3TGplSm9USGdVLW81clBOV2t5eTZkeWRpWDZLTjVLa0tuUm5jTWVsd1FPMU5tbDQ0VENHdnJSM2k0VERjMU9PUkkzSHBIMjNiS2hqVF9nZzFtV2NmbEJ2cjdqSzBMWDdaYU94VDF3Q2ZuVEJfQVhxeEgxR2FUUnRRaWxkRkpqUVdYeTJ0R1MyVkQ5ZS1qeUlTODlHSktDQVhNOGc5MHF0c1hwMVQtTWNaUkRBamEyQk10ZGptLUFBeVpBT3FEcERReDMtcG1TRFZ3?oc=5",
+      "published": "Sat, 12 Dec 2026 20:41:42 GMT",
+      "source": "PC Gamer"
+    },
+    {
+      "title": "Game Recap: Bears extend winning streak to eight with road victory in Miami - Chicago Bears",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0Ezb0h2VEoyanlQejg0NUxxbkhMMGV2SENlcWJyTnVVaHlyVkV6WDBya1Z3NFlUZllhd1UyOXozanNQZFBTV1EzXzMzelgwU3p2SjQ3NlQ4WHlHV3RKWWlic2FaWUpIaFc2VlZzNWs4MkFsNXdlS1ZJYldnczByZWtRbk5iMEpQb05YZmI5aVJ6dzdYbF93OV9vdTM2RWFXYnF0Zld2Z3E?oc=5",
+      "published": "Sun, 13 Dec 2026 23:32:04 GMT",
+      "source": "Chicago Bears"
+    },
+    {
+      "title": "Game Preview: Bears at Dolphins | 2026 Week 14 - Chicago Bears",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3MWZJeGo0NktqVWxKYkxfWlY2dHo5dFdiUmgxTnk2Y25mbUx6b0JqakxiczVMc3RDZHh6QUt4UTJzZTk4TmVsczE1YmFIU2NtRUtDUzd6bTAtWFNINjB2R1BIUXhtRXBLQzRpc1phNVU1NjA1RkZKMDBpRU96dDg?oc=5",
+      "published": "Sat, 12 Dec 2026 15:00:35 GMT",
+      "source": "Chicago Bears"
     },
     {
       "title": "GTA 6: The AI race to clone the world's biggest video game for PC - BBC",
@@ -224,82 +272,34 @@
       "source": "BBC"
     },
     {
-      "title": "‘Twin Peaks’ Video Game Made in Partnership With David Lynch Estate in Development at PM Studios, Paramount - Variety",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmJmTklnVUJjNUtOalhmYlZiNFF1M1JGZzF0Y0JHVjJMYmNIb1h3VjNfejkzek5oQld5Mlc1SDZSdUJMZ0RBUVRHOVRTMTRyVHQ3Z01mUU1TSHdaX1pVNU40LXVydWpvQjhNZGZFd1lTYmJXSENXejhzRm1ONFlZMFZSTHliTzdXU0t4aUEtSzI2YW8?oc=5",
-      "published": "Wed, 09 Dec 2026 18:11:00 GMT",
-      "source": "Variety"
+      "title": "Luna December Content Update - Amazon Game Studios",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tN0l1aXJXNEk1YVZHYWdIR2JjR2NBZXJKMWZiR3RIS0tDTlNNVExmNEhZbTJqUXIxRng2eUhUWkxuNjdLT200VXpldUZUNWNiMzB3SU50VWJSMWJOTDhlTXlUb1FCRERSOUFHdDZTTWZPQ0xPdkxsLXo0Xzc?oc=5",
+      "published": "Thu, 03 Dec 2026 21:26:44 GMT",
+      "source": "Amazon Game Studios"
     },
     {
-      "title": "Army rallies past Navy as two QBs lead dominant run game - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTGFaSjZlMmRnNHNEWHNnV0JybUlGMHVoaGlMZHRPUTY1Ni1iRUQ3M3NoTnpFc0VkYjhTWktmOWthTDNSaksxd0Q3N2tiM2g2bzZ1Wl9QUGRfcVBLaXZlVEpzZU8yRGZRTDhvTWE1VlhBYTYzNmVUZEYwMnhjMFhja3lLX09fcTBXaTBRc1lyM2lKaXBuaWhMSGR5RkJaRHB2V2wyZ2VYd2NrWndpemgwRy1qYnJ3RERvRmZWNnk5RkF2V3dnbUh3WEg3YS1LWnhn?oc=5",
-      "published": "Sun, 13 Dec 2026 00:07:00 GMT",
-      "source": "Yahoo Sports"
+      "title": "Blockbuster GTA VI release shows cultural, economic heft of video games - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmVUcjFqVHQ3ODNqUlJONHpXLUxoWjlDVzNha1RoYnVPT2tnV3U4X2dpXy1XVE9WSlYxYjZUYUwxbXJwYU9QYW5DczNkLWJfS3lHdTBQaF9seE1icnpTc3Zwdzl5eVA2bjBLdUw4bFd4UXMtLTliWmdFYzcwNk9iSDZJV21OWVdVZGJvYWNWSzd0Ukx0S3NqN2NZN2dUeWNUSEt1Z1F1cWZmakFTT21JdTB30gG3AUFVX3lxTE05cXJ6SFh5dlBPY1lXTDR5OEY2Nm5INUZ2SGozTWVZUHNINU5lUi1YMGwwQU56RU4wZzRScUVRTmlIdHZsd3dQdF9qRFNNaFVOeUJyYnI2VGVaUWo0amJHQXRDczNqeE5vS0RqNW94R2tFZVV5VWhqcVJGWFQ2U1ZQUDl1Tmtpd0VubWlvamNQUWgzQTFzcVNHaVFZdlVONlc4c09sc1Z1c0FJWlFiZ3VxZnN3azhiOA?oc=5",
+      "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "source": "Al Jazeera"
     },
     {
-      "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDllTHY3QWhBSjlNT3BsZzZuN0kzSWNlNXY1MjNNZEdveDhRRW1mZWxHY2E5Z0pfS05EY2ZoSVpEZ1hMa3dtMXEzalZUaG40akZqNUZuZ045MkRwQ2REVjlmOGdXT3pXdzBJc2FWYkVnVm1vYkh5bUx4eFBDUmY5OGo0ejlfMW1BYTB2QU92bm94NlVFMkRNb19oY1hyWlFER1BPZ1Z2a0dmcjROUUNHTXpucEFqS3JraUZlM3dfZWIxMk82?oc=5",
-      "published": "Sat, 12 Dec 2026 17:17:19 GMT",
-      "source": "PC Gamer"
+      "title": "Headset outage apparently impacted all games in the 1:00 p.m. ET window - NBC Sports",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaHdtbHpJOXBfQmwtTWhJNzBZYllKTkx2a0FCQlQxYnc1aFRyVmFDeWdyelIzV2t5cUM3Yl85ckpQTjJKSWw3YS04ZkxGRUs3ZXl1eWY2TXByREFqZnRwS0x5X2FxTXRhRC1YeGVkZFBKZ1BsZW9WLXdoa3M0NnQ2ckNtY3huY3ZIWVdjQS04alNDVjR0ZjBLVThVdlY3bTV4SGVMLW1TaTlhajBReUVBTDU2MVRyUVJ4dFdrWTdpOHhIb2tBUXY2SUJzd18?oc=5",
+      "published": "Mon, 14 Dec 2026 03:59:42 GMT",
+      "source": "NBC Sports"
     },
     {
-      "title": "Philadelphia takes on Orlando on 3-game losing streak - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdi11T3o0ZUIzWEd0UTVQWlhMVFFwUUl0cXo5VWU2NkhZMnNDR1JvMngyZmFVS0h6UGNNRWxmb0cwX1JjUlduSVFFSXJSdWdKSGRzSUdMOEtJRTRiZkxteFRKLUduZHk2dEZEX2Rza2d5VzdOSEVJS21PSnptWXdTWnZJVGpVMExJODkzNmFKM0NsU0xoTE9IOG9n0gGfAUFVX3lxTE5nSmVmUW40YlBzNm9pTmo4cE5keVFIUUZIaGhTVS1mWXhNdnpmLVZxYzE2MGtnbHQwMUpNcTdfQVdTOU1wRVNzU3pGMk1TNnh0eTNVTllmZGI2WlNaRERzNUVITVZRa3JKUm9yaEdzZXJIVWRmdkZUVnJOSUllajVjcEJFWE50bXFYeUM5VjU5SldwTTZjNnhpOW0yRER2OA?oc=5",
-      "published": "Sun, 13 Dec 2026 07:43:46 GMT",
-      "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-      "title": "Larkin, Hutson help Canadiens top Blue Jackets to end three-game skid - NHL.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQU41bDVja0ptUmN3bU1GTjVISzZpZk1ONl9lckRVbEpsaUZ0QU8wUlVBRHJFbjFKcnVTdlhuel9XazJTVVk5MFNFR2xpMk5GM1V0QUZaclQteU9DdnNlbkY2U3lfR0J0WS12M0h0eW5Sc0piNjVYLWEwcWlxYmxWZGpYQXFzeldpWXVqZVlPLVdmemN2Nl9SaQ?oc=5",
-      "published": "Sat, 12 Dec 2026 23:52:08 GMT",
-      "source": "NHL.com"
-    },
-    {
-      "title": "Conventional diagnostic tools overlook gaming disorder in female players - News-Medical",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGFaMVlvMDZKSVpOT2lSZno1TThTUlBBeDFjZlZkSE1vd09PLXE5ZTl0WC02VjhvTXJHV2ZEWmdhd3N0bWNYaVlrdjgxZEFwZXBxYmYwbjB5NWJIRWlERzdVRjkxeGZTNnoyUkROb1VOdzVFUzFXZXZRZWwzczlRM0gtV0QyclBIZklzSUFqdk8tYXhaYko5YkI1NTRNM3JGQ0xwT01RZEJPTm4tejc2aWVqMnVuSmo5NV9vdg?oc=5",
-      "published": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "source": "News-Medical"
-    },
-    {
-      "title": "‘Star Wars: Galactic Racer’ Debuts on Amazon Luna Day and Date With Wide Release (Gaming News Roundup) - Variety",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTjZ5T292dm44S1JaMnlPNnhHcEdzZjlxZldwR0U1RGFONkp2QUEwOGM2ZG9KWmxacVBabF8zd3NBT2tBVjNOMDN4LV9UcHlkMk9xWnA3d1FwUDNCbUN2UFV6bklRVlM3RGJwUVlDWXlHYUFVZVgtRkctYU9IM2xLa051cjQ?oc=5",
-      "published": "Fri, 09 Oct 2026 07:00:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "NFL games on TV today: Full schedule, times, channels, live streams to watch Week 14 football - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbmxwT0xQQzczcnNhSDdnXzFLTVRKMmR2UjVyV1dKRnR5c1BGMUFmNjZuRVZYNjZKYnlJNlg0OGloaWd1ZWFsQTc4WFdWVnJEdHpUemZ6RVhmSzNwc2dWcElpVUxqV2lCbzRxSUo0TzJZVWt0WEp2cFdzYXhYTWZqQVJB?oc=5",
-      "published": "Sun, 13 Dec 2026 15:03:01 GMT",
-      "source": "Yahoo Sports"
-    },
-    {
-      "title": "China's campaign against Taiwan reaches video games - Taiwan News",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96eG1iZUl3UDF6a3AtbXRhcVVTN0lyTVY5ZHYzNldZSVV2MnR6VDlISWI0QmNGS3Z0ZlZHRGYxdkVOSmZNdXAtTTIxRXNVOGlnQmxxSA?oc=5",
-      "published": "Sun, 13 Dec 2026 11:48:00 GMT",
-      "source": "Taiwan News"
-    },
-    {
-      "title": "‘God of War Laufey’ Sets Release Date, Preorders Open (Gaming News Roundup) - Variety",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3NQUS1jMzR6QXNjX3diYllRUWQwbzRGNG5HTjRHZThCdXRYZ2NTb0M1R1RuM1Q1M1pDbFU4dEF2MTRWRkh4VTVmQ2FucmpOWFRmVE9qRVRqaUtqQzVnVDFqVWItX2I3VHpGQk5FMG5vd2JCSi1FRXZJd1VqMndNRlkxZnltalBw?oc=5",
-      "published": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "'It gives me the ick': Can you cheat on someone with a video game? - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ZDBScmwxZ2UzWEFUMkZyZGc4RTNjczhSZVlycXRvSkJXei1rSGpwNzJJZDdJczZPNkxWX2dFNUt3YU5fWWhQTERkZkp3VVBfUVhGSzlDVXZXbzg?oc=5",
-      "published": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "title": "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RNm95ZEIzSWJPaVhFUkE1dVRVTDJoTFUxOGV2WUUzRjRYRkktMFoyU0N1Sk4tcnpoOHVvMEV0X2FRckVKV0pZdFd5SW42QWs2M0RlbV81am8yNW8?oc=5",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
       "source": "BBC"
     },
     {
-      "title": "Bruins Sign Surging Prospect To NHL Deal Before Hurricanes Game - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTzFaUEdaVmJDSmpmTXVfXzRGbHBTaW5kckhwN1dfS0YyeDFERXZneThXeERvemp5Tm5YZWlkYi1yVnJoYkVieTJWX240SVVuOWFYWnBkQlJwWkNDVnJ6QlNpa0Mwa3poUXNOdmdWN212LXZHVUZWOWo1amF5dUo1VHNmOG9PeXFtMXUxVjVRUlI?oc=5",
-      "published": "Sun, 13 Dec 2026 12:10:54 GMT",
-      "source": "Yahoo Sports"
-    },
-    {
-      "title": "GTA 6 reviews say highly-anticipated game is a masterpiece - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QYzNLR182dmNxMWNGNGItTVNHZ1l2UjRPRkY1WGt6WkxBUHZXYkktZmhjekl5M01lUHdicHhCZ1FPRjh1bERTWFBwWldsMWQ0LURiUG9EdHFMdzg?oc=5",
-      "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "source": "BBC"
+      "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales - Take-Two Interactive Software, Inc.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFVKWGxPZEhCVC1ZRl9YUUxEaW5mWmRFVEJrSjhxeHhDZGRTeXRQUHR3VEpOV1lMVUY5ZU5NYmlFaG14RkxvZ3dLS1JTRGRYUzBPQzkxeGlCZUZxWVFzLUkzekJ1R3VmQzdJd3N1SFkyd2hxRWF6bVZUS2ZmaVdEMkxQN29aM2Q3WWZHVkI5MG1vMzNsWHI1bDJtTQ?oc=5",
+      "published": "Fri, 20 Nov 2026 19:31:41 GMT",
+      "source": "Take-Two Interactive Software, Inc."
     }
   ]
 }
