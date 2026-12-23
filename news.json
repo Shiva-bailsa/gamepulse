@@ -1,18 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T03:04:31.247792+00:00",
+  "lastUpdated": "2026-12-23T11:10:00.754559+00:00",
   "articles": [
-    {
-      "title": "Govt Names Infosys, NHAI, Gaming Firms In Tax Irregularities - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcWVVNFhWY0lvYjZORERVbjJ5YktPUkpVVjQtU054UlpKYUg0Um1ncXpfNkY5emxyNUF2dmpaUkVNdGFoQXc5Z1VqSktmeXZDbm9pYkNNbnFNUWNYNng0bWcyZW9pSWpxaHpZR2hVa2xSZmxYM0JLSlNVMDE4OV9GTUoyQzYxYWxKN18xOFB2YWZkRnZsSmNlVUJldE9sVHF6ZmJoZkhBOTNwTmRYRDQxTWFfemFjUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 16:01:26 GMT",
-      "source": "TradingView"
-    },
-    {
-      "title": "Microsoft Confirms Xbox Sign-In Outage Hitting Consoles, PC And Cloud Gaming - NDTV",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGZESDVRZ2RDcEdBN2ctVHVVbElQNmh4Q2hRcEh6bmo4UlBZX1hoMzgxb3JJRGNTUkZJbTRrUUlJZFd5LWt5VlVoY2JiUkdwa3BIZjRneGlhNm10M2tVeGZyN2c5bTVUZ3JpU2loWEVmRXpaTDFSU3dHblQ4MGtSOC1lSUxDRUtpb0FTTXdCNml5RDlnWjNETkNxRkdRdkRTNk5YNFhTTGtWR2xqQzFaUVpwTklOYkHSAb8BQVVfeXFMT0JYeWpQanhMdUhqT0dkaS13T3MtbGY4RklKY1V3dWJqcmpydjNMWjVmT1RrR3pqSEtueUJjd3RIUk5KQzdMdTAyaXEtaTBhMEpwRWVXYVZzblVyMFZlTEl4S19JU1VUX2lNTF8zVmd2X0ZmRzMtZm9ydzVzdmdBQTdoUnhraVFRNjViOGdXVG5HSkpJa19RQkJCUmVKRV9uWm1qMmNzWEJMTzNQWnBVM1ZZR0NWOFdDa3VTbGJ5eTQ?oc=5",
-      "published": "Tue, 22 Dec 2026 12:40:05 GMT",
-      "source": "NDTV"
-    },
     {
       "title": "The next generation of game development - OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZmhydDhuMmJicFJJaDVsc3lyUmp0bjlxWnRIVHdQQm5lYWxoUGV6N3NTSDl5OGJjNjUzc1NvT3dXazdTRlhEX21TamN0djVsZmtQQTh6XzM5M3N3bVA5YXJnWjZYZ3NnY1E?oc=5",
@@ -20,10 +8,10 @@
       "source": "OpenAI"
     },
     {
-      "title": "With ‘Avengers: Doomsday,’ Disney Launches Tie-Ins Across 10 Video Games — the ‘Largest Theatrical Gaming Initiative’ in Marvel History - Variety",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
-      "published": "Tue, 22 Dec 2026 16:06:00 GMT",
-      "source": "Variety"
+      "title": "3 New PS Plus Extra Games Available Now in Final Update of 2026 - Push Square",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTWRHSG1XQVFMWHJicXN1ZkY3SXVGNmpoWUlXdzlWWGdFYnZmWGZ0X1Y3akdNeUxTeEhDc0tWQjJtV1FMdzdldDRxTlJzX0lhMHNzRUQ2QXR5NkN0NTU2WDlENXJ3dFNVRWp6cndFMEdUM1FfZnlDdUxadmtuUC1xT3RKS2E2cUR6UGlIX0lVeTdVQmgzWVVoaEQ5aWJvUWlRZVJRbjhn?oc=5",
+      "published": "Tue, 22 Dec 2026 10:30:00 GMT",
+      "source": "Push Square"
     },
     {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games - BBC",
@@ -32,15 +20,57 @@
       "source": "BBC"
     },
     {
-      "title": "Christmas screen time: Counting the hours your children spend gaming may be the wrong approach - Phys.org",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5STGhuQjJmeHJYZHR4WmJmVGpsWXY2QVFVRUQ3amVBYmstN1JKM0FxTmFXX2ZuUUtuY0MyMHZyZTJwOE5Wbk5mQVhST1ViY3NxWk5nWHNzbl9KUU1hd2R1MXZTdzBrODVDOExjNkNqWDBaYUNNTmxoTmVQaTVldw?oc=5",
-      "published": "Tue, 22 Dec 2026 15:00:04 GMT",
-      "source": "Phys.org"
+      "title": "Microsoft Confirms Xbox Sign-In Outage Hitting Consoles, PC And Cloud Gaming - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGZESDVRZ2RDcEdBN2ctVHVVbElQNmh4Q2hRcEh6bmo4UlBZX1hoMzgxb3JJRGNTUkZJbTRrUUlJZFd5LWt5VlVoY2JiUkdwa3BIZjRneGlhNm10M2tVeGZyN2c5bTVUZ3JpU2loWEVmRXpaTDFSU3dHblQ4MGtSOC1lSUxDRUtpb0FTTXdCNml5RDlnWjNETkNxRkdRdkRTNk5YNFhTTGtWR2xqQzFaUVpwTklOYkHSAb8BQVVfeXFMT0JYeWpQanhMdUhqT0dkaS13T3MtbGY4RklKY1V3dWJqcmpydjNMWjVmT1RrR3pqSEtueUJjd3RIUk5KQzdMdTAyaXEtaTBhMEpwRWVXYVZzblVyMFZlTEl4S19JU1VUX2lNTF8zVmd2X0ZmRzMtZm9ydzVzdmdBQTdoUnhraVFRNjViOGdXVG5HSkpJa19RQkJCUmVKRV9uWm1qMmNzWEJMTzNQWnBVM1ZZR0NWOFdDa3VTbGJ5eTQ?oc=5",
+      "published": "Tue, 22 Dec 2026 12:40:05 GMT",
+      "source": "NDTV"
     },
     {
-      "title": "PC users risk their personal data as hundreds of 'free' retro games get replaced with malware - GAMINGbible",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTBSX3lHY0RXVGxzZDJhWWFsOEV6R0dqY2dMVFZMMi10b2MtREVJMGxZSGx3cEFaTUpiWGlpUl9mRGZSeXJ4cm5tbmZfWkNfaTY0Z3hnNHJKbU0yT2d2eWFnNkp4WUxDMEd2N0JNTnI3WVAtSExjbGJvN3hTd2M2WDRMQjMtTTkzOEUxQVRpQno?oc=5",
-      "published": "Wed, 23 Dec 2026 03:00:00 GMT",
+      "title": "People Are Building Games In Hours With Claude Opus 5.6 AI But Reddit Is Not Fully Convinced - Gizbot",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDNXTnlXcVZHU0VHNkVoNW1JMnJUS3hnZmF2U2xhcGhGem01Z1AwTWEyeDNYQ3p6RS1jb01kMGkwZ2Y2U1Jnc2lzSEZDWjU3SHJTUWtrYTZmOXFScEpqTUkwMEVpa1BNdU1mRTFveUJvclFqUHFmZHFSV3JEVm9GWnBGMFVBMndOUkRiZldwN3c4QWMwcUNVbVlKQk40RVRjOENVNUp5VndtSFFaaXhBeUVUTEcwTUVPc214czBFWWNmbGRkM1hQYUtqWlVhNktlT2FBclB3?oc=5",
+      "published": "Wed, 23 Dec 2026 10:40:30 GMT",
+      "source": "Gizbot"
+    },
+    {
+      "title": "Iran bans sale of GTA 6 over violence and nudity - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5",
+      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+      "source": "BBC"
+    },
+    {
+      "title": "Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19 - XBOX Wire",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHNkQ3h6dFZOTXM1Wk04SzN6dUtuTEZWZ3VRc1AzaHhWcUgybUR4TmZ0a2Q3TktGajhoSUZLZm9nVUwxQjQyeXQ1SGVDQ3hqaXB4Q1FaaFVBanpYTXZPSWFLNFRRR25fVmhFU3JOYWRVUzVBQlZxRE9kSGtQR2ZRSzVZb1NDN0pneUEzWEh3OEdjMkUweTdVRFlIUFBqQdIBowFBVV95cUxPcEoyQ19NMjF5Mkpra0NRVWg5SUUwWDE1QXh0Tllfbm8tU2RoeklfaE9jOFhOeU13VUNVcHJfckVpSVpfUzR2SUdJMWlGaGdlUEVXakNlUDVjMUtHT1FZMlA2T1NDYWt5QWJDVlZhTHhzd3E5VXNnV3dzUnNMcDVjYjE0WW1WNlY3bHdkSVVZWG5wQlBZSEVtWU83SVNhTFltbFhZ?oc=5",
+      "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "source": "XBOX Wire"
+    },
+    {
+      "title": "Retro Recap: Phantasy Star, Ridge Racer & DOOM - All The Classic Gaming News From The Past Week - Time Extension",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQnp0Mm1wajZTSlNKTU1zZlIzb29BVXRsY3dBTUM2QTBQMDhTXzBUVnJwSHRqdXJkb2tKUXBiY3hBTGZMZXA1WTBYWHZPMTZtWlR6SmFubHg3eXNma2FsT1ZhbmFLRlh1V0E1SWdadVFWdk1LTjFoLWxxODhCeDlsai1pV0lWdWxXMXRNSXdpMWhZNE90WlBRMjRGUVJ0YnFaVnlIaDY3N2I0T3lGS1QwSy15QndQWklGbGx3bTRhZHF6cW1ydnNfVVA0NnI?oc=5",
+      "published": "Sun, 20 Dec 2026 10:00:00 GMT",
+      "source": "Time Extension"
+    },
+    {
+      "title": "GameStop is auctioning a vault of 14,000 gaming collectibles. For $100 million, it could be yours. - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1Z0x6c2JJZ21hbGFvVjZHSHctYl9GaDVWMkE4RmNucHRoam5pTVhkM1NTc1FPeFdndGNLZXpVQlMtdGVwcGdrdUVjb3ZzcmRLU1YtQ1o5Z3BEemszT3lDeUY4X0hGNGNIbEZ6S09ZaWJWVDVGMTRRdWp5TQ?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "source": "CBS News"
+    },
+    {
+      "title": "Avengers Doomsday Game Tie-Ins: Fortnite, Marvel Rivals and More - Variety",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMVkxU00yZkRvM05LbFk2aUpTbE9EZGZhMEsyZ0FxQ1NQQnZ3Ynp4OHJyblZQWVRWa1FZa0c1U3FBQTcycG1mUXE3V29GN2xPS0J1MGVJY3IzV1I4NUE0MHNkb3FROUdDdmtJLW10TFZFdkIxaDIybmFJRW1YY1NGcU9VQVFkUTM2YjkxLXpWeTlEaVlTcW42Ny1zNV95SEQ3TFBZMg?oc=5",
+      "published": "Tue, 22 Dec 2026 16:06:00 GMT",
+      "source": "Variety"
+    },
+    {
+      "title": "5 of the most anticipated video games of 2027 - upi",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1hkZktzTEZEbk5ldk9yd0ZLZFNiRkUxLTBHUDM0STF2TE0tMWtuUFIxRnpBRnlhYmI3aVpVLVA0Qko4S0JKT0k3eHNmSVFqT3c4dmhlb1RkMkVrNklKYzhuMVUzejNyT1lVclpGcEVHcWJ0YWNvM1ZXa0lQVXpxY2VVdWZXR1dzUnZ0OHhvR1kwXzc5Y2xpdXRPbThaZUxZeGV3SDFYQ1RXMzFfWW1pSHdQbkJrNHFUR0s00gHAAUFVX3lxTE5aczctRE0xUmxZb3J6NmNxTjRIV0NyMnh1WlZVWDVrZVI1VWdNcFlPMlN0SWN3d3hJaDNUbmIyZkctMlU0bDRieGVLbGxhODhpRVQ3eGdhMGZvZW52VXBJOFNEeXhHSXNjc2NXUHpmN1dVZmVmZEYwOGM4Q2ZpWUNEemRzdXZxaWhOcS1GRkFObUJreE5Hd2ZmbVI2V2JrOVMzcmM1Q1RENXdUMTdTMldtc01KR19tUVc5dTRtMVg1OQ?oc=5",
+      "published": "Wed, 23 Dec 2026 09:45:06 GMT",
+      "source": "upi"
+    },
+    {
+      "title": "PC owners get limited time to claim this free sci-fi Bethesda game just before Christmas - GAMINGbible",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGhmR25iYTFFZXZ5Q2NXTUE3a1NoTUJaWmFxTVYyUXdYSkQ4QW0xcjVic2pMWHpySWlKdlA1NjVOOEd3c21SQmpEd3pPQjJvYkUwQUE4UndXOXVzZXVLV2N5SVVxbWZnZkJhRmt3OWVINVA4aXhHRkM5RVV1eXdnd1Q5Q2p0SVRsX1NCa2RuWmZRYnE2Y3c?oc=5",
+      "published": "Wed, 23 Dec 2026 11:00:01 GMT",
       "source": "GAMINGbible"
     },
     {
@@ -50,28 +80,10 @@
       "source": "Windows Central"
     },
     {
-      "title": "Charlotte ranks 12th most frustrating of the 50 cities studied for gaming internet. - Queen City News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1pveWZ3bGRKekdMZzV0QWMtYVBBWm1rbU9KMklNNll2OWpaN0hWZGYydGUxUWJrZGNac3p3UkhhdFRiMU9pZ2JIZW8zN0VYZml4VjdCOENub00wYURibG5hUG1HWUNDeXBhMk82aFM0aW80WTNHMmxzdVVydHdqTTZDekdNbDFXLVlrcjFLVjhKLUVmZFh2UzVkOTlMM2c?oc=5",
-      "published": "Tue, 22 Dec 2026 23:02:49 GMT",
-      "source": "Queen City News"
-    },
-    {
-      "title": "Feds, 2 states sue Roblex for deceiving parents that the popular game is safe for kids - PBS",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDlqek51T0RLanI1Yi1jekpiLWRQRGdjS21oU3NNQjBfdHJLNUUzaTdWVGpZVTVoX2d2b1FkZGtaY2c0a2djTmtPaFJvbjFuYXNCb3V3SW1GTVhJYVdralhaM1QyT3dvWE01aUpYUHlfc0FYQmhLWC1uZkZmeUdHU1czOU5IQjh1dE9SQWdwUnJmM3Z2di1kbFBYS2ZtX1hxcnJWVHFnbGlKZEJCX3o3MkM4MDdHY1g2dTBxZmNn?oc=5",
-      "published": "Tue, 22 Dec 2026 20:44:58 GMT",
-      "source": "PBS"
-    },
-    {
-      "title": "Three February away games selected for live TV coverage | News | Official Site - Chelsea Football Club",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dzOWR3Z29rYk5OblJVQ1ZwRm9LX1RPalhrbnNfbVJqa1UyZzVzVENxcEZfSy1QbzlhY3dKRUFDZzZOalFtc2V4bVYzUGYwT2lXY29XR21RTHFZSWVnRVpTUmxDaVU3MUhuQzF4SFgwM05tSWVSVnFyNlpjODh5Nl9XTHhJamhrUGJ2emdiRnE1bTFFZktWWWM3Y1Axdw?oc=5",
-      "published": "Tue, 22 Dec 2026 16:00:00 GMT",
-      "source": "Chelsea Football Club"
-    },
-    {
-      "title": "Omar Sharif on Bridge: an Egyptian actor, a computer game and a lifelong obsession - www.thenationalnews.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb21lak9ieklfRGh6LUd2R195STRrQUoxVVVNcm1qZ2xpeHlGSVR3OUNUSVY1Q2dSOUxoT1JhcTV5SWRwd1AwMzE3ZDdXcHRjVVRHMnFmeVJZTG5VYkJiRU51UlNIbGNNbDhsTktRbENYVDc5WlRpS3BkNm5ESm5UaVNPS2hJeDF3WHdyamdtV2otQ29aSkE?oc=5",
-      "published": "Wed, 23 Dec 2026 03:01:17 GMT",
-      "source": "www.thenationalnews.com"
+      "title": "Cute but sinister anime board game roguelite HITORIASOBI gets Steam Demo. A girl fights chess-style battles with toy soldiers - AUTOMATON",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVWJCeUM5MEhBX2ZMQTh3NWFrRWg0MWRSN3NrLXRkbWwzXzlfVkJpZjQ0LWxTMUoxaWFCTGVQMDVIMC1BSl9RN01FSlF5ekM2UDdlM0d5SE8xRjlhWnB0OU5ITUx6T0RQUkFZZEdSU0VYNkktTDV4SEtZQ0F2UXNsaG9WVGkya3V3dndXdDlwRkt0VktmanM2bmpSU1d2UWZhTFc0TDZBUWgzb1YzTGktMDVMZWp0NUNUZkh2Mi1xdHdyeXRHX3dQVFVTTEx6aW9ZUjBOcm50SWpGMTNLRDBNYXlTVnB5QjdyYS1jYWhWdURyREk?oc=5",
+      "published": "Wed, 23 Dec 2026 08:13:08 GMT",
+      "source": "AUTOMATON"
     },
     {
       "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them - PC Gamer",
@@ -80,52 +92,28 @@
       "source": "PC Gamer"
     },
     {
-      "title": "Cover Reveal – Final Fantasy VII Revelation - Game Informer",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2JSYjVjVmNfd2lDaTMwV3Y2Q3J4eW54VlEtSlJYaVl1RTF1UzFCRDlxUmhTTDFyMVRHS1BGQjdVenp4SFItUktHMEtSTEtyb0VsVW9DWE1XX3lYVjRlR01wQXhSRDlYTG9falhWWlBKc0RaeVBQVWpSX3YtR1ZqRzJPZmhTUl9Jc19FM1lmUFJiWGNo?oc=5",
-      "published": "Tue, 22 Dec 2026 17:35:00 GMT",
-      "source": "Game Informer"
+      "title": "Feds, 2 states sue Roblex for deceiving parents that the popular game is safe for kids - PBS",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDlqek51T0RLanI1Yi1jekpiLWRQRGdjS21oU3NNQjBfdHJLNUUzaTdWVGpZVTVoX2d2b1FkZGtaY2c0a2djTmtPaFJvbjFuYXNCb3V3SW1GTVhJYVdralhaM1QyT3dvWE01aUpYUHlfc0FYQmhLWC1uZkZmeUdHU1czOU5IQjh1dE9SQWdwUnJmM3Z2di1kbFBYS2ZtX1hxcnJWVHFnbGlKZEJCX3o3MkM4MDdHY1g2dTBxZmNn?oc=5",
+      "published": "Tue, 22 Dec 2026 20:44:58 GMT",
+      "source": "PBS"
     },
     {
-      "title": "Premier League fixtures on Sky Sports: Arsenal vs Liverpool and Man Utd vs Arsenal among live games - Sky Sports",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSUlfY3lFRi15MHZwbm5maGhHSkpwQ3E2NUE3Qi1iNElNSFJwNVBkc2dLNzBOMFpKZ29mLUdxRUdwNjh3VzlOUGZndEJEbHlidWpqOXZfVko4d0dtRV9oSUt5LV95amlXNVp3aDVsRGdiUDBOVTdNM2N5TlNXR0t2OWxENXo1b0Ixelg3Y1JuN28tVGR0NjJZc1EybXVOTlpwcFk4ZjhRbUw4VFFHTWgtNy03OFgydU5ta0hmdHRaRjE2a0NjOUlnVzc0OE5aVTFEV05RVFZqaDEzTzNVOFByeg?oc=5",
-      "published": "Tue, 22 Dec 2026 16:23:03 GMT",
-      "source": "Sky Sports"
+      "title": "Free games guide: claw machine roguelike «Dungeon Clawler» in Epic's week of freebies – News - OutNow",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHByb3d0MnZPZ0lKSHhHbUhDVXhiLWR3UUZ1ZDhLWnVmc1Y3UmpvWDNISWUtdlFtNjlwVWliTU5WSFk1QnBRNWpKNE1hdHp1WnpiTUw5bkpTSWJiWHdHcjVBeUF3RzZfNUNYdFlXcGdzQWgzd0U1d3dSTnpnNksxbDZSc2R4RHBVMXNCVFg1OHZ4WjZEdGl6V1lieW1udF9scVNGV1ozTmtRemxZVnNPdzRrbFVBYmM5N0E?oc=5",
+      "published": "Tue, 22 Dec 2026 19:54:00 GMT",
+      "source": "OutNow"
     },
     {
-      "title": "Game Preview: 12.22.26 vs. Buffalo Sabres | Pittsburgh Penguins - NHL.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aSXdXNUxyUnZ2MDVTLTBWb3hBcEVzSjlqRWo1Q01wcEJjeFhLRkNVUk1rbkd3UFRHYmF0MkVkTTl5Z3hTc01mMW56aHUwNVRocHFPWWJIU05tMW02Y21VcVE0X1FaejlMQVNlemYtXzRPRnhoaGM3ZGdvT2tZZw?oc=5",
-      "published": "Tue, 22 Dec 2026 19:44:55 GMT",
-      "source": "NHL.com"
+      "title": "ASUS ROG launches five new OLED gaming monitors ahead of CES 2027 - India News Network",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmpxQUp5Z21Xb1Q5MEVqWXZabmplOGhlbzRQcTd2WG5ub0IwbWtuSW40SUVUdXJJbWgwd3JnRmI2VE5lQTZDelRBVU5DU0FLYjJOT2FMckp2elZ0c0tlWkVHWkUxUkNRMWw1LWpiY0tQQ0paQXpuR2RXTVNjM2NJVTdlOFNXMjBsY3ZCelpPcmpaUG16RTBRMDFlY29sbWJGOXNPdm5tN1luRXc?oc=5",
+      "published": "Wed, 23 Dec 2026 05:47:30 GMT",
+      "source": "India News Network"
     },
     {
-      "title": "Iran bans sale of GTA 6 over violence and nudity - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pNGZvRjZyYjA3T0k4Sk14VE41T2RzNVdhdENmckk5YmJoUF9zWjZ6bHVtakNSZklRV1Q1STRkQVZYbng4RHU4MzJDaHFUX2NRRnZSOFQxODlqREk?oc=5",
-      "published": "Sun, 20 Dec 2026 09:37:08 GMT",
-      "source": "BBC"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Comes to Fortnite (Gaming News Roundup) - Variety",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01ZbDJTTWNSM1prZWgtaF9oVW9heEVSTUtTN2NIZHpoUExVNy0yMWtBVkszQ2FoSmNvT0k5a2ZNa1lOVVlrd25Lb3ZGbDVzLWlva3NwWmVFYUhvYjc3N2tvUWJiM2tycDRkM1FLeFZ0MDlfZE9fN0JpTVdCX3dMaE5PRlJqLVJLVXBTZmZPRQ?oc=5",
-      "published": "Thu, 17 Dec 2026 17:43:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game - Variety",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3RZamNEckJTM2lxTFVKRGVMeXRkcUphWElRTjVRajhFUXR5NkJUYUFhbkpyVUhMTjFPd21oVThpbGc5bGdXbjlyR0RaQjBmbEtHZGNBNDlqbmdGSF9hMVppb2RBay1acUdFYklQTnR4UHhLUXN3cVM1VGxqMUVXRDZWN0NMV21YVWtxZHZVTWlIRlV2Tm5nQjNGVnJmUHVhcEJpdGdUWHg?oc=5",
-      "published": "Tue, 22 Dec 2026 23:32:00 GMT",
-      "source": "Variety"
-    },
-    {
-      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
-      "published": "Tue, 22 Dec 2026 11:56:42 GMT",
-      "source": "BBC"
-    },
-    {
-      "title": "China's Delta Force players seek young African gamers to 'farm gold' on the cheap - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oLWtKaFh2MzVXX21fXy1YMThGRWFsQ3JDdzJJS1hLU1dhNGZqX2hFVnpuNGhCTUxudDhodmNxN1BfOXhvSFBHUnJ6WURWN1FKR21CVXdlS2JET2c?oc=5",
-      "published": "Thu, 17 Dec 2026 01:28:36 GMT",
-      "source": "BBC"
+      "title": "Three February away games selected for live TV coverage | News | Official Site - Chelsea Football Club",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dzOWR3Z29rYk5OblJVQ1ZwRm9LX1RPalhrbnNfbVJqa1UyZzVzVENxcEZfSy1QbzlhY3dKRUFDZzZOalFtc2V4bVYzUGYwT2lXY29XR21RTHFZSWVnRVpTUmxDaVU3MUhuQzF4SFgwM05tSWVSVnFyNlpjODh5Nl9XTHhJamhrUGJ2emdiRnE1bTFFZktWWWM3Y1Axdw?oc=5",
+      "published": "Tue, 22 Dec 2026 16:00:00 GMT",
+      "source": "Chelsea Football Club"
     },
     {
       "title": "More than a game: How basketball is helping young people find hope, belonging and a future - UN News",
@@ -134,16 +122,64 @@
       "source": "UN News"
     },
     {
-      "title": "Xbox Live suffers 'major outage' as players locked out of games - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeFMxS2NiZkg3ek9VZTdXckpsZWJJQUp5QmJxM2MtZUk3TVMxWVhtbTFRZUpoVkpfc3ItNHQzWUtGMkY1MllWS0ZhclQ1MjJyUGhNMjdzU1FVNWs?oc=5",
-      "published": "Tue, 22 Dec 2026 15:01:14 GMT",
+      "title": "‘Avengers: Doomsday’ Comes to Fortnite (Gaming News Roundup) - Variety",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY01ZbDJTTWNSM1prZWgtaF9oVW9heEVSTUtTN2NIZHpoUExVNy0yMWtBVkszQ2FoSmNvT0k5a2ZNa1lOVVlrd25Lb3ZGbDVzLWlva3NwWmVFYUhvYjc3N2tvUWJiM2tycDRkM1FLeFZ0MDlfZE9fN0JpTVdCX3dMaE5PRlJqLVJLVXBTZmZPRQ?oc=5",
+      "published": "Thu, 17 Dec 2026 17:43:00 GMT",
+      "source": "Variety"
+    },
+    {
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOX0lSUTgzazhBcUVkS2p4eHM1TUdDcEt2MXdCZl9BcnUwNjdLTmJSaExTSWxReGFDcko4ZVZtM1JzYjMtN0xpQmtzNmQ1Vjc0bE1DREVSUEVjcmJIM0xoYnp0bVdDWmJ5bVJnUlpfYlE5aHA5YkNPTUhGeXVWampTUERhZVpzMkdORU13bGdwSHQ3eFd3MFpVS0xNTXhyakZjNzJfYmNNXzhjOUlzZ09fYmdYOTR6emJvM1I5QzJTRms4M2hPd3BZNGhEMGdNMFp5TWpReGNLemU4UE5wWHc?oc=5",
+      "published": "Tue, 22 Dec 2026 18:40:04 GMT",
+      "source": "PC Gamer"
+    },
+    {
+      "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game - Variety",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ3RZamNEckJTM2lxTFVKRGVMeXRkcUphWElRTjVRajhFUXR5NkJUYUFhbkpyVUhMTjFPd21oVThpbGc5bGdXbjlyR0RaQjBmbEtHZGNBNDlqbmdGSF9hMVppb2RBay1acUdFYklQTnR4UHhLUXN3cVM1VGxqMUVXRDZWN0NMV21YVWtxZHZVTWlIRlV2Tm5nQjNGVnJmUHVhcEJpdGdUWHg?oc=5",
+      "published": "Tue, 22 Dec 2026 23:32:00 GMT",
+      "source": "Variety"
+    },
+    {
+      "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYm81S1I3a1RYQkJIc2IzM1U4UEdsYWJSMXE5Z2p2cC1mbzYyTW95Uzd2UExIekZHZ2tNbFh2NHZFdUk1ejlJN2QwUU1xVUNJVnRfRTNlMjZkcG50V0JiRExCTy1iWmVkRnJPMklsSUJXMzRqaDJUZ1daWEJnN1lZLTJkd0VhMGd1ZWxvaFlxU3REcFFIMkkxblFXVFlOR1M1dTgydGU1aE9XMDlYLWZtRWV5T0p5OEFKbHdVekdUNW9XNmZEczUtc1RZR1V6Vy1ESi0xQUdmYkc3eTJSVkJBWnlpUnI4NHRsUDdFUDk2V1VBdWNTeVhzLVlXNU50eVF2RjNSa3ZjWnk3SE0?oc=5",
+      "published": "Tue, 22 Dec 2026 14:29:12 GMT",
+      "source": "PC Gamer"
+    },
+    {
+      "title": "Omar Sharif on Bridge: an Egyptian actor, a computer game and a lifelong obsession - The National",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb21lak9ieklfRGh6LUd2R195STRrQUoxVVVNcm1qZ2xpeHlGSVR3OUNUSVY1Q2dSOUxoT1JhcTV5SWRwd1AwMzE3ZDdXcHRjVVRHMnFmeVJZTG5VYkJiRU51UlNIbGNNbDhsTktRbENYVDc5WlRpS3BkNm5ESm5UaVNPS2hJeDF3WHdyamdtV2otQ29aSkE?oc=5",
+      "published": "Wed, 23 Dec 2026 03:00:13 GMT",
+      "source": "The National"
+    },
+    {
+      "title": "Cover Reveal – Final Fantasy VII Revelation - Game Informer",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU2JSYjVjVmNfd2lDaTMwV3Y2Q3J4eW54VlEtSlJYaVl1RTF1UzFCRDlxUmhTTDFyMVRHS1BGQjdVenp4SFItUktHMEtSTEtyb0VsVW9DWE1XX3lYVjRlR01wQXhSRDlYTG9falhWWlBKc0RaeVBQVWpSX3YtR1ZqRzJPZmhTUl9Jc19FM1lmUFJiWGNo?oc=5",
+      "published": "Tue, 22 Dec 2026 17:35:00 GMT",
+      "source": "Game Informer"
+    },
+    {
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5",
+      "published": "Tue, 22 Dec 2026 11:56:42 GMT",
       "source": "BBC"
     },
     {
-      "title": "High tech gaming is coming to downtown Springfield - Belleville News-Democrat",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4d2N2MkthUFQ5TF93c3V4ZFJya1kweDVGeWxuS1ZXVDd3RXZiUmdfemM2LTc3ek9MWHNlTXBJYlZnUUxhUFc2LU81T0dFUlZxcXBDWTFsMVkyQWMtazNFX01ncGxWY0NHTGZydE1B?oc=5",
-      "published": "Tue, 22 Dec 2026 20:54:00 GMT",
-      "source": "Belleville News-Democrat"
+      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 - ASUS Pressroom",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmRCdE5jdFJhcUF0REQ2VExrRGthT1Vxejk2Sk1mZ1NfMENTVWpvaVEyRDhDYzgzNDgxZVdYclBtUU1VRlg5RGZfTWQwWXRjU2p3NFZiQkZWeWN1TnFBbWY0LU9QbzZzU1NpaVFaeHVUWko3dFJXM3RiS2JfaHJjTTFQTTZrRFdfbkpQNmxIZW1Demx3aXFmSHRzUTE?oc=5",
+      "published": "Tue, 22 Dec 2026 02:55:07 GMT",
+      "source": "ASUS Pressroom"
+    },
+    {
+      "title": "Massachusetts gaming revenue down 18.7% in November - InterGame Online",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUd0cWJQbktvMWFaREk4VjB5S1NGRS1rcGZ4dlA4VUhwN2dMQk54Sy02TERGaHdjR19OMHJ5Wk9MMmVsQXBlbmN0d1J2ZDc4MmN1NHU3eFZ4dk1YUnVuUVRySWI5LUdYWWtKOHJwU2s3eENMSGdDRm9USExMazRyQzlMWnFvN0hBd1RYUGtxbWh6ZlY1bktwaG1ydHJ4ZEZycjdBOEkyT3ZLOThMdnc?oc=5",
+      "published": "Wed, 23 Dec 2026 09:35:23 GMT",
+      "source": "InterGame Online"
+    },
+    {
+      "title": "China's Delta Force players seek young African gamers to 'farm gold' on the cheap - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oLWtKaFh2MzVXX21fXy1YMThGRWFsQ3JDdzJJS1hLU1dhNGZqX2hFVnpuNGhCTUxudDhodmNxN1BfOXhvSFBHUnJ6WURWN1FKR21CVXdlS2JET2c?oc=5",
+      "published": "Thu, 17 Dec 2026 01:28:36 GMT",
+      "source": "BBC"
     },
     {
       "title": "‘Legend of Zelda’ Trailer: Link and Zelda Team Up to Defeat Ganondorf in Epic First Look at Live-Action Video Game Movie - Variety",
@@ -158,10 +194,10 @@
       "source": "BBC"
     },
     {
-      "title": "Patriots flexed into primetime game vs. Broncos in Week 17 after last-second win over Chiefs - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUHNmLUNsSHE2Z2t5V3RmUjVkV1BwbGVieHk3RnFRN0JyUmJTWllsRHZfS0xRU3UtOG5xSWQ0OHo2SUhiTkJhRmdTdmpDYlh4WlVPSWV0TXdHMUFYeE9veWNjQ0pRWFpKT3M5eHJWY1NZQlRIWXVRcUFRalZKRkhOMldsZG1EQmQxcUd0a1V0UmZQTFhtc2lNaGtfVkMtWWloVmVtRjktd1c3Wm0tMld5NUFaclJzazJrOGNUN3hkVEVtWE9UblRNTEZkYlVZU3hDM1Rlb1R5RGk4eHVNaWxPZnMtcFgxYWNzV3NDdXdR?oc=5",
-      "published": "Tue, 22 Dec 2026 17:00:25 GMT",
-      "source": "Yahoo Sports"
+      "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnlzenkxa0tfakRiRVNXQmM1UlhrTDBVMXdXaGFJZTFxWEVBNWpRZTA3Nm1DUlAxNnY1X3c3OU5NRW54dElldWlfdlhpVHBEZEY1OTVzbmsyOWMxSFBuU2RKWWdqRXNpZHhuSEdLYmJDVmJtUVlNbnNlS2dFeGFWNUtUVTVBUzdPa1Jz?oc=5",
+      "published": "Tue, 22 Dec 2026 19:48:46 GMT",
+      "source": "Game File | Stephen Totilo"
     },
     {
       "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio - PC Gamer",
@@ -170,10 +206,16 @@
       "source": "PC Gamer"
     },
     {
-      "title": "ROG Announces Next-Gen OLED Gaming Monitors for CES 2027 - ASUS Pressroom",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmRCdE5jdFJhcUF0REQ2VExrRGthT1Vxejk2Sk1mZ1NfMENTVWpvaVEyRDhDYzgzNDgxZVdYclBtUU1VRlg5RGZfTWQwWXRjU2p3NFZiQkZWeWN1TnFBbWY0LU9QbzZzU1NpaVFaeHVUWko3dFJXM3RiS2JfaHJjTTFQTTZrRFdfbkpQNmxIZW1Demx3aXFmSHRzUTE?oc=5",
-      "published": "Tue, 22 Dec 2026 02:55:07 GMT",
-      "source": "ASUS Pressroom"
+      "title": "The Hundred Line developer Too Kyo Games’ newest project is an original IP codenamed “Cthulhu,” government subsidy program reveals - AUTOMATON",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUNUdFdCaGdTaW5ZX2hLTFNpcUstRGJMTlRTckNrUkp1bmpoMzNWQkQyam91QzJMYVJaQnRsSTVTd3hFdDRpODd4dXBVTHl6cC1SaE5rWVMxeFBpV2VoX0RRYkhvbEFMSm9MREE0TnczcEdSMEVIWHdsNGszdzNjZUJZcnV4c0xvM0VLWFc4SlQyMU93WF9kMkJsMUR5UzJkdWtEckt5cVV5MkxqcnE5RVdrSUl5MngwdzdFdE1UaW1WX041Y3FUVnVpU083Z05XcHYzblM1eFlUQ3JaaVZsX3FOLUljMHoxMFVUT3RTTmZKek5GOWc?oc=5",
+      "published": "Wed, 23 Dec 2026 07:19:21 GMT",
+      "source": "AUTOMATON"
+    },
+    {
+      "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves' - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPLUEzVXpxMHo1SGRkaDlGblAtVXRQZ1h5V1RUcWxtdnNqa1RqUUN5U2UtZzZrbE9NdUJJOXpCa0hneVZuU0w0WkUwdDZsd1daR2pYamVOSTM3bUUyNGR5alp0MWEtOWUtdlMtVWtJV2ZOS05TZ1QySTNNVmpSZ2RLUHpZQjdSM242Z1U3d2d2N19vcWhuRkx3QXJNeHRiUXJ3R21nelNnYnRDZmpDcURoaVloc2h3UlRYc2lUZE9Db29kTTFvVDZMT3VHeVpnQkZfUlNpSWtpZVE2RVNhWGU3UUR6ZVVtVkktZGtZdk5ySW12Q2Z1cUt2TXd0TFNYbmRMbFBQS2hRd29OQ3R4WXpyQ2NXR25jUURjWG1OLVEzTVJmOTMzblYwcQ?oc=5",
+      "published": "Tue, 22 Dec 2026 14:27:19 GMT",
+      "source": "PC Gamer"
     },
     {
       "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases - PC Gamer",
@@ -182,10 +224,10 @@
       "source": "PC Gamer"
     },
     {
-      "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year - Nintendo Life",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcHhJTTNxVjVKWjJqdDhrSTN1LTlTS0VhckZPc24zdjhzNDV0RFE1eURHQTE5LUxXakNBbm9iaXRxSk8wdU9ueWRKanN1S0lJRmYzZlBkdHVDcUEwMnNWaVp4dzJqQnYyX2xOUDVXOFMzQTduVWc1QjE2amVqWl82MVB6UFVzVFZsRDhzR0ZfSUxNYktqYkJjdVVXc3hodW5hYzdaTzFfS1BfUjhWMFUtbkZ2UG95MHpJWk5OWVU5QlVQYy1qMDk3bG96Q3k?oc=5",
-      "published": "Tue, 22 Dec 2026 18:45:00 GMT",
-      "source": "Nintendo Life"
+      "title": "Warriors rule out Stephen Curry for Tuesday's game vs. Cooper Flagg, Mavericks due to 'injury management' - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdEROdlE0QzI1UU0zRmNtV0dOWkJrdnNTczA4cmd4aUY5Z3pRVVZDYzRYNVlBSVVKOWFvWjhmcERRb1IwUXE3aklCblM2blBSNnZHVXFsU1dpNmJlOHVpT2RHTng0TkhvN0JQV1ZwVmdRZkd0dlREbkpkTHhZOTFzXzZQX1JoRlJsSF9WdW1ENE0wTndhMW12bmo2VEliMW90bDNpMTJjZ0U1OEZ6VTZ0QV9xb2Y1WkxrR0xYbHJGajNjOWg4NjctWi1VTm5EdkhqN3o5emliYk1sQ1ZDUHM0NUItQ1l1OHo2MktHZ1VUakxldG1Zb1NRRkd3?oc=5",
+      "published": "Tue, 22 Dec 2026 22:36:10 GMT",
+      "source": "Yahoo Sports"
     },
     {
       "title": "‘GTA 6′ Developer Rockstar Games’ Workers Vote Against Union Recognition (Gaming News Roundup) - Variety",
@@ -194,10 +236,16 @@
       "source": "Variety"
     },
     {
-      "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORmY1eXZiWURNM3lsVWwwU1piR29UNlgtN0hFdm8wVzZwR1dDNHB4eHp5cUxPckhjOUlIRXluOEl2Rm5wcHN0OE91VllwUjF2MDBGTlNtaG1XcHgtTS1nSGp4SjZCa2NYTEJEcDlzeFBJclBKTTFPLUt0WExoWUgwTGswWkVyay1MWV9wOF84djBGTnQ2RklUaS1kSkdxTUsxWlVETDV0T0ZYS3gtNWhPVFBLWVU0UFBUUzRQempnMDI5TlctYV82WnNhMXk3eDR3djJJOHJyRVpiRUlBMUhr?oc=5",
-      "published": "Sat, 19 Dec 2026 18:43:29 GMT",
-      "source": "PC Gamer"
+      "title": "Xbox Live suffers 'major outage' as players locked out of games - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OeFMxS2NiZkg3ek9VZTdXckpsZWJJQUp5QmJxM2MtZUk3TVMxWVhtbTFRZUpoVkpfc3ItNHQzWUtGMkY1MllWS0ZhclQ1MjJyUGhNMjdzU1FVNWs?oc=5",
+      "published": "Tue, 22 Dec 2026 15:01:14 GMT",
+      "source": "BBC"
+    },
+    {
+      "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5",
+      "published": "Mon, 21 Dec 2026 17:29:04 GMT",
+      "source": "CBS News"
     },
     {
       "title": "Game Awards 2026: GTA 6 wins big and Lady Gaga's Witcher 4 role revealed - BBC",
@@ -212,16 +260,16 @@
       "source": "Simulation Daily"
     },
     {
-      "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5",
-      "published": "Mon, 21 Dec 2026 17:29:04 GMT",
-      "source": "CBS News"
+      "title": "Celtics get good injury news ahead of Blazers game - CelticsBlog",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTFxVlhfZkhFNDh4ZlNsSXJQZzZxNG1iM0JHb1FXU0JzOUdISy1Vdkg0YUJHd09qSkdqQXE0OEJxRnRpV050V2QzTUJ4WDV5NlYyYTRjQy1QSVBGMnRnZ0NZSXMtWWI3cGR2T0NERVJvalNqalprV0hRb3ZWd3RhSFo1RkloTmpyYTZITFRhX1lNbXhWNGotR0s4VEk?oc=5",
+      "published": "Wed, 23 Dec 2026 00:37:00 GMT",
+      "source": "CelticsBlog"
     },
     {
-      "title": "Pennsylvania gaming revenue fell 4.4% in November 2026 during the first full month of the skill-games shutdown. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDBjbGFndXlxbDVHcjVDeEZuLXdGYmswb0hHY1kwa1g5MkgyTXpVSF9YeXh6MUpiQW90TUo1OHEtU3poOFhvS3laNG0yUlBUT0NwbDMtQ2NFc1ljRjBpbi1UQkN3THN5cGhsQ2NnZldHeGhsa0Z0ejZlNVlKSkU5VndKdTBsdHRZZk93TnUtMldzcEE1X2xLV19OQUp3QUhKOURUQURiU1FaZ1I1?oc=5",
-      "published": "Tue, 22 Dec 2026 20:16:13 GMT",
-      "source": "Pluang"
+      "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year - Nintendo Life",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcHhJTTNxVjVKWjJqdDhrSTN1LTlTS0VhckZPc24zdjhzNDV0RFE1eURHQTE5LUxXakNBbm9iaXRxSk8wdU9ueWRKanN1S0lJRmYzZlBkdHVDcUEwMnNWaVp4dzJqQnYyX2xOUDVXOFMzQTduVWc1QjE2amVqWl82MVB6UFVzVFZsRDhzR0ZfSUxNYktqYkJjdVVXc3hodW5hYzdaTzFfS1BfUjhWMFUtbkZ2UG95MHpJWk5OWVU5QlVQYy1qMDk3bG96Q3k?oc=5",
+      "published": "Tue, 22 Dec 2026 18:45:00 GMT",
+      "source": "Nintendo Life"
     },
     {
       "title": "Regular gaming may help visual skills, study suggests - BBC",
@@ -230,76 +278,28 @@
       "source": "BBC"
     },
     {
+      "title": "Patriots flexed into primetime game vs. Broncos in Week 17 after last-second win over Chiefs - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUHNmLUNsSHE2Z2t5V3RmUjVkV1BwbGVieHk3RnFRN0JyUmJTWllsRHZfS0xRU3UtOG5xSWQ0OHo2SUhiTkJhRmdTdmpDYlh4WlVPSWV0TXdHMUFYeE9veWNjQ0pRWFpKT3M5eHJWY1NZQlRIWXVRcUFRalZKRkhOMldsZG1EQmQxcUd0a1V0UmZQTFhtc2lNaGtfVkMtWWloVmVtRjktd1c3Wm0tMld5NUFaclJzazJrOGNUN3hkVEVtWE9UblRNTEZkYlVZU3hDM1Rlb1R5RGk4eHVNaWxPZnMtcFgxYWNzV3NDdXdR?oc=5",
+      "published": "Tue, 22 Dec 2026 17:00:25 GMT",
+      "source": "Yahoo Sports"
+    },
+    {
       "title": "Tickets available for Forest and Sunderland games - Manchester United",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTRDNGdvcU9raDdPWVNzbjZXUVhCcjJyMUJmRk1Ec2hBR1JFLUpaeFBxYjZsY29hVFBBS29yVEJtUDZ3TWNYWEwzUEt4UmNfaEtBelRBWVB1b2Q2dkV3YUluSXJuU05VcXlsTVFYdXR4bExfLUtHVWJnelFwZHFfdThWQll4ak9fWFJnQg?oc=5",
-      "published": "Tue, 22 Dec 2026 13:46:50 GMT",
+      "published": "Tue, 22 Dec 2026 22:36:52 GMT",
       "source": "Manchester United"
     },
     {
-      "title": "The Legend of Zelda (Movie) Direct 12.22.2026 - Nintendo",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZGxTd2dXbVNHc19pRFhCSzg2c1A1SzRGUHhnQ3N2U3Rwd2p4VHZDM0ZSZHFCX3JQT2hNZjlVbmZZaHVqdkd6NmQyMjZwWFdZUVZNX2lDRXdWRlI0cm9qX1BMZnVHblFxLWtRbFJXYzQwdUZVemwzZWZtQlBTelkycHZ4TmRtMmRn?oc=5",
-      "published": "Tue, 22 Dec 2026 16:02:52 GMT",
-      "source": "Nintendo"
-    },
-    {
-      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry' - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQW5jaTZtVXprWno3S1VXakJQazBUbW9mWkh1UUJNNWJYWUFLUzA3SE11VG5CblZZQ09ndGFlcnJ3SlJKVzNXX2ZTa3VFSUpyRnNDMDVEb05vRV9HSDJWUHR5RW9SejA3STRFV185YTdaeEEzemcyR2l3WWNydWw2N1lCdlNNbXJLTVc4czY1bVNBanV4Y0ljOWNzU2dPVWw4QjY4RURtNFNuRHdsQTFodFFYZEdEZTJlVkhJQ1VjYjh1UmRmemNzajJ0c1hsZHV4bGNWRnJ1Q1U2THh4Y0MyWGttZWRPQQ?oc=5",
-      "published": "Sat, 19 Dec 2026 22:41:17 GMT",
-      "source": "PC Gamer"
-    },
-    {
-      "title": "Regulation needed for online gaming messaging - MP - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oaFJHeUNCQlJfaGwybm1IaTlMbXZXMWZyUjZyVG5ycF94UEVJWjZSWW9JU2dpSXlkMXRkeUZtV2syWDh5YzNnYTNEZ0t1NnBMMmpwUDhWa29DcVk?oc=5",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "source": "BBC"
-    },
-    {
-      "title": "The screen-time fallacy: Why gaming risks vary widely among young players - Iowa State University",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFNZNE90cWZnNGNKNXpTck5taU4yZ3FTakcxWVpxRVlyT0tWTzVoMUZ5V3NRS0RLSVpDdlhZVEE2Q3ExZFlDYzQ0U1dqZ2hydFp0VTUwSVJJX1doM3RQb0U3NUx5Yi1Faks4TmR3TkdmNFBfcGJCeGZwYk5RcDMxbWwxUGVlWVEtYmptSlF4M1BIeE9STVc0c19TRDNVQUc1MmRPaA?oc=5",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "source": "Iowa State University"
-    },
-    {
-      "title": "Hospitality and Racing Newsletter December 2026 - NSW Government",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVkpua3lWekotcTRQN1dCaUl6NVdnV2I4MUxrUVExSkZJRFJOckJZUVNfRkVRdWh5VFBQV2FBUXMwYXF2X09aN0pLMEkxRTNTMzM4ZFZraXM1aF80Q3Btb0h0VTNKUDhCSl9WSFRIdlMyejZHU3JfX09EaFc0SVFBdVkyTm8waHlYQnAteTljUjlud2ZHcG9KVFFuY3pMSDBkTzVqZ3RzSzZCTS1zWE1WLVNSWGE?oc=5",
-      "published": "Mon, 21 Dec 2026 10:45:22 GMT",
-      "source": "NSW Government"
-    },
-    {
-      "title": "Luna December Content Update - Amazon Game Studios",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tN0l1aXJXNEk1YVZHYWdIR2JjR2NBZXJKMWZiR3RIS0tDTlNNVExmNEhZbTJqUXIxRng2eUhUWkxuNjdLT200VXpldUZUNWNiMzB3SU50VWJSMWJOTDhlTXlUb1FCRERSOUFHdDZTTWZPQ0xPdkxsLXo0Xzc?oc=5",
-      "published": "Thu, 03 Dec 2026 21:26:44 GMT",
+      "title": "007 First Light Arrives on Amazon Luna - Amazon Game Studios",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oMWZTS000RVVpelZNRFNFcVNmTmViR1RRbndGZjAzUkpQM09fRFh6TXhNeGNDaEJWSS05UDNJRE56d1RuaVhVWURxWjBDRjF5ZDZndkxLMDItdjRCaWpja09yQ3JrRy1ZN2RfMmkxNTBCWGwxM1J0YQ?oc=5",
+      "published": "Mon, 14 Dec 2026 23:08:53 GMT",
       "source": "Amazon Game Studios"
     },
     {
-      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports - PC Gamer",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQTlKTjZDVmZGd1k3OGpYQmhHb1JJcmFiMFRJZ24wZTNZam1sUGVXX0F4TjBnNnh6UE42VlpSOWViV1A2a1RYbUpkZXFPc2djVGdjWC01T3d2UnBuYVhablBZWF9nb29ValhkVldXZ2F5ZWNqNnV6VGl2WDJaT2NJVWlYVG1FTVZFSWNPWk4tNzVfeUh6VVY1SU1jb2JGaTI3T2x5dXpMTlc5WldqdDYwODU0NEpCaGdqeWRvUDlxRTdpLWZtSGRFX3o3eUVYRmtWWGRCcUJPYlZRNzlIczMzSkpra1FoSExVTGdkTnA3Q2lRTmxJOWVYZVNR?oc=5",
-      "published": "Mon, 21 Dec 2026 01:05:14 GMT",
+      "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs - PC Gamer",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaHIzcDFjYmY2MVJjU0ZfeEU4U3lPWU12d0tKajVXZGs1MWQ5Uy1HYUdTTXFXeWllczkzclJzeWhwamVPa2t2cVk1TzNUTXRpNEdLWDBpZE8tUjMxczUyTlNJZXJ0dG8wVXdDd01DQklLZGxsejdWY0xtYVE5Y2p3ZWcyWUs2WmZubTlaSy1qSFFCaE9wMVlFNUQ0d2Rzd0Q1a1kxZUxSUnRVQ3hTYk4wZVRBSU4yOTI3VDRWbnRjVU9YcWNsQWxPMGlaVUIzTmFDZWk4TWhzckpIQnUxU0k0?oc=5",
+      "published": "Tue, 22 Dec 2026 11:43:27 GMT",
       "source": "PC Gamer"
-    },
-    {
-      "title": "Man Utd's next two games against Nottingham Forest and Sunderland are their biggest in 20 years, says Paul Merson - Sky Sports",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXJlWG5sQ1pNSkdzSU9HM3JhenJ1WndqVGZiZVQzZFdEUlh3Mmx0TjJMeEJUTjRIMlZ0d1hWUDFQamtmWU1mOEFaM2gzSjd1QXlSNFRIUW5RXzh1YzZpbmxPQXFRRUpleHhibGVjMEtudjlQQms2ZmI2M2hYWkFVNy1nMkg3QzNGMFFoLXVObUxEOGRlNDM3bzBrNHJHenIwQzhGTkY1WjhWM1owRkhvTUxLY3F2QXdkdU1tS2U0WVVDeHdNMDd6d1FmMXRHdjl0TFVuWUZVSDVtMmZPd0tCSk5rdjZQb3pnZWdrb3RhRzhKZw?oc=5",
-      "published": "Mon, 21 Dec 2026 20:45:48 GMT",
-      "source": "Sky Sports"
-    },
-    {
-      "title": "Mobile MOBA games market is forecast to grow fr... - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTEE0aXc1T2pVZHpFNi1GUGVfdmNkMUd3YjlObkpFRWczbV83dm8tRkNzaURfcko4cWJrTUlVUE1zOUEtX05yUWFfWEhKa0d6U0dhYkhZUVhidmlnVlNPNm5ZMU5HU2lmZEtnNUlsNEs2ZjFnR0pEeFhHblF3SlBDdnFlUUZsajFD?oc=5",
-      "published": "Tue, 22 Dec 2026 23:18:44 GMT",
-      "source": "Pluang"
-    },
-    {
-      "title": "In Depth: 71% of Lumbee voters voted against a gaming ordinance. A casino could be coming anyway - WRAL",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85bWVOQ01vQ2xaWVJINXp0cE03eUI0clR6ZlJJRlhaSW5QTjA4MXRuVmM1VlFuaS1SN0h1bDFiUk14MEJEeDdIZHhEVVk5X3pfcTc5NVlNLVB6SUpQblQzRlMyV1VhcVdvX1c1SWRyRzFQMGYzbHItZUF6eHo?oc=5",
-      "published": "Tue, 22 Dec 2026 20:25:07 GMT",
-      "source": "WRAL"
-    },
-    {
-      "title": "Victor Wembanyama (rest) misses game against Bucks - NBA.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkeS0wUlpZMEJYV05QMktoZDlIM2d2UHBQb1BsdUtGWWRTTDBIb1BIWHU3UDg4eFpMb2N1eEg5VWpBQzlsTmpGMHdkbDJKR2wzQVFEdEYxZFV0NjBpSjl2MUNfVWJ3NUtsN2hYQThFU3E?oc=5",
-      "published": "Tue, 22 Dec 2026 04:19:17 GMT",
-      "source": "NBA.com"
     }
   ]
 }
